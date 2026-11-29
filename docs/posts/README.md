@@ -26,6 +26,7 @@ keywords:
 
 ## 选择、比较与测速
 
+- [机场套餐价格榜｜33 家月付与不限时套餐对比](/posts/airport-price-ranking)
 - [2026 机场推荐与对比：按月付、流量和客户端选机场](/posts/airport-compare)
 - [2026 VPN 与机场怎么选？代理订阅与节点避坑指南](/posts/vpn)
 - [机场测速方法：延迟、丢包与晚高峰稳定性怎么测](/posts/airport-speed-test)

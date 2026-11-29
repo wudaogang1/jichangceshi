@@ -66,7 +66,7 @@ updated: 2026-11-24
   <div class="home-section-head">
     <span class="home-kicker">RECENT GUIDES</span>
     <h2>最近整理与更新</h2>
-    <p>优先展示能帮助完成实际选择、测速和客户端配置的内容。</p>
+    <p>想先比较预算，可以查看<a href="/posts/airport-price-ranking">33 家机场套餐价格榜</a>。</p>
     <p><strong>最新测评</strong> · <a href="/posts/xiaomingcloud">小明Cloud测评</a> · <a href="/posts/miaomiaoyun">秒秒云套餐价格与优惠码</a> · <a href="/posts/guangnianti">光年梯套餐价格、首单优惠与节点表现</a> · <a href="/posts/huanqiuti">环球梯机场套餐、优惠码与测速</a> · <a href="/posts/liulianyun">榴莲云机场套餐、优惠码与测速</a> · <a href="/posts/dalaoyun">大佬云机场测评</a> · <a href="/posts/shandianshu">闪电鼠机场套餐与节点</a></p>
   </div>
   <div class="home-update-grid">
