@@ -38,9 +38,9 @@ const choices = [
 ]
 
 const tools = [
-  { name: '公网出口 IP', platform: '网络检查', mark: 'IP', tone: 'mint', summary: '查看当前浏览器的公网出口地址', path: '/tools/#toolbox-ip' },
+  { name: 'IP 查询', platform: '网络检查', mark: 'IP', tone: 'mint', summary: '查看公网出口地址或查询 IP 与域名', path: '/tools/ip-check/' },
   { name: '本站响应时间', platform: '连接测试', mark: '↔', tone: 'blue', summary: '测量浏览器请求到本站的耗时', path: '/tools/#toolbox-response' },
-  { name: '客户端下载与教程', platform: '安装指南', mark: '↓', tone: 'violet', summary: '查找 Clash Mi、V2RayN 和 Shadowrocket 的安装与导入说明', path: '/tools/#toolbox-clients' },
+  { name: '客户端下载与教程', platform: '安装指南', mark: '↓', tone: 'violet', summary: '按操作系统查找官方下载和导入说明', path: '/tools/download/' },
   { name: '机场测速方法', platform: '实测指南', mark: '↗', tone: 'amber', summary: '记录延迟、丢包、抖动和晚高峰稳定性', path: '/posts/airport-speed-test' },
 ]
 

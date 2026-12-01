@@ -1,35 +1,14 @@
 <script setup>
 import { onMounted, onUnmounted, ref } from 'vue'
 import { RouteLink, withBase } from 'vuepress/client'
+import { clientDownloads as clients } from './clientDownloads.js'
+import { normalizeIp } from './ipDiagnostics.js'
+import { toolDirectory } from './toolDirectory.js'
 
 const ipEndpoint = 'https://api64.ipify.org?format=json'
 const probeCount = 5
 const activeRequests = new Set()
 let disposed = false
-
-const clients = [
-  {
-    name: 'Clash Mi',
-    platforms: 'iOS、Android、Windows、macOS、Linux',
-    download: 'https://clashmi.app/download',
-    downloadLabel: '官方下载',
-    tutorial: '/posts/clash-mi',
-  },
-  {
-    name: 'v2rayN',
-    platforms: 'Windows、macOS、Linux',
-    download: 'https://github.com/2dust/v2rayN/releases',
-    downloadLabel: 'GitHub 发布页',
-    tutorial: '/posts/v2rayn',
-  },
-  {
-    name: 'Shadowrocket',
-    platforms: 'iPhone、iPad',
-    download: 'https://apps.apple.com/us/app/shadowrocket/id932747118',
-    downloadLabel: 'App Store',
-    tutorial: '/posts/shadowrocket',
-  },
-]
 
 const online = ref(null)
 const ipResult = ref({ state: 'idle' })
@@ -74,28 +53,15 @@ async function requestResource(url, read, timeout) {
   }
 }
 
-function identifyIpVersion(address) {
-  if (typeof address !== 'string') return ''
-  if (/^(?:\d{1,3}\.){3}\d{1,3}$/u.test(address) && address.split('.').every((octet) => Number(octet) <= 255)) {
-    return 'IPv4'
-  }
-  if (/^[0-9a-f:.]+$/iu.test(address) && address.includes(':')) {
-    // The URL parser checks IPv6 notation, including compressed and mapped forms.
-    new URL('https://[' + address + ']/')
-    return 'IPv6'
-  }
-  return ''
-}
-
 async function lookupPublicIp() {
   if (ipResult.value.state === 'pending') return
   ipResult.value = { state: 'pending' }
 
   try {
     const { ip } = await requestResource(ipEndpoint, (response) => response.json(), 7000)
-    const version = identifyIpVersion(ip)
-    if (!version) throw new Error('Invalid IP address')
-    ipResult.value = { state: 'done', ip, version }
+    const address = normalizeIp(ip)
+    if (!address) throw new Error('Invalid IP address')
+    ipResult.value = { state: 'done', ip: address, version: address.includes(':') ? 'IPv6' : 'IPv4' }
   } catch {
     ipResult.value = { state: 'error' }
   }
@@ -148,7 +114,7 @@ async function measureResponse() {
     <header class="toolbox-heading">
       <div>
         <h1>网络工具箱</h1>
-        <p>查看公网出口，测量本站响应时间，获取常用客户端的官方下载与设置教程。</p>
+        <p>检查出口 IP、流媒体与 AI 连接、DNS 解析器，或查找客户端官方下载。</p>
       </div>
       <p class="toolbox-connection" role="status">
         <span class="toolbox-connection-dot" :class="{ online }" aria-hidden="true"></span>
@@ -156,6 +122,14 @@ async function measureResponse() {
         <strong>{{ online === null ? '读取中' : online ? '在线' : '离线' }}</strong>
       </p>
     </header>
+
+    <nav class="toolbox-directory" aria-label="工具目录">
+      <RouteLink v-for="tool in toolDirectory" :key="tool.path" :to="tool.path" class="toolbox-tool">
+        <span class="toolbox-tool-title">{{ tool.name }}</span>
+        <span class="toolbox-tool-summary">{{ tool.summary }}</span>
+        <span class="toolbox-tool-arrow" aria-hidden="true">↗</span>
+      </RouteLink>
+    </nav>
 
     <div class="toolbox-test-grid">
       <section class="toolbox-panel" aria-labelledby="toolbox-ip">
@@ -227,7 +201,7 @@ async function measureResponse() {
             <a :href="client.download" :aria-label="client.name + ' ' + client.downloadLabel" target="_blank" rel="noopener noreferrer">
               {{ client.downloadLabel }}
             </a>
-            <RouteLink :to="client.tutorial" :aria-label="client.name + ' 设置教程'">设置教程 <span aria-hidden="true">→</span></RouteLink>
+            <RouteLink :to="client.tutorial" :aria-label="client.name + ' 设置教程'">{{ client.tutorialLabel }} <span aria-hidden="true">→</span></RouteLink>
           </div>
         </article>
       </div>
@@ -307,6 +281,61 @@ async function measureResponse() {
 
 .toolbox-connection strong {
   color: inherit;
+}
+
+.toolbox-directory {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-block: 1rem 1.5rem;
+}
+
+.network-toolbox .toolbox-tool {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: start;
+  gap: 0.25rem 0.65rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--site-c-border);
+  border-radius: 12px;
+  background: var(--site-c-card);
+  color: var(--site-c-ink);
+  text-decoration: none;
+}
+
+.network-toolbox .toolbox-tool:hover {
+  border-color: var(--vp-c-accent);
+  text-decoration: none;
+}
+
+.toolbox-tool-title {
+  font-size: 1rem;
+  font-weight: 720;
+  line-height: 1.4;
+}
+
+.toolbox-tool-summary {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  color: var(--site-c-muted);
+  font-size: 0.86rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.toolbox-tool-arrow {
+  color: var(--vp-c-accent);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 850px) {
+  .toolbox-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 510px) {
+  .toolbox-directory { grid-template-columns: minmax(0, 1fr); }
 }
 
 .toolbox-test-grid,

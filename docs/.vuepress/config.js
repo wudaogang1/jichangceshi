@@ -6,13 +6,14 @@ import { relative, sep } from 'node:path'
 import { setLocalImageSize, socialImageMetadata } from './image-seo.js'
 import newsUpdatesPlugin from './newsUpdatesPlugin.js'
 import { reviewCatalog } from './components/reviewCatalog.js'
+import { toolDirectory } from './components/toolDirectory.js'
 
 const SITE_URL = 'https://jichangceshi.com'
 const SITE_NAME = '机场测试'
 const SITE_DESCRIPTION =
   '面向中文用户的机场测评、VPN 选择、翻墙术语、网络加速器区别、节点测速与客户端教程，强调可核对数据和短周期实测。'
 
-const collectionPaths = new Set(['/posts/', '/topics/', '/rankings/', '/reports/', '/deals/', '/risks/', '/news/'])
+const collectionPaths = new Set(['/posts/', '/topics/', '/rankings/', '/reports/', '/deals/', '/risks/', '/news/', '/tools/'])
 
 const organization = {
   '@type': 'Organization',
@@ -190,7 +191,14 @@ export default defineUserConfig({
       { text: '优惠记录', link: '/deals/' },
       { text: '风险记录', link: '/risks/' },
       { text: '测评方法', link: '/about' },
-      { text: '工具', link: '/tools/' },
+      {
+        text: '工具',
+        prefix: '/tools/',
+        children: [
+          { text: '网络工具箱', link: '/tools/' },
+          ...toolDirectory.map(({ name, path }) => ({ text: name, link: path })),
+        ],
+      },
       { text: '站内动态', link: '/news/' },
       { text: '提交测评', link: '/submit/' },
     ],
