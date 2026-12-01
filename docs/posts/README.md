@@ -4,6 +4,7 @@ description: 按机场测评、VPN选择、翻墙术语、网络加速器区别�
 date: 2026-08-04
 updated: 2026-11-25
 lang: zh-CN
+pageClass: content-directory
 keywords:
   - 机场测评
   - VPN
@@ -12,9 +13,27 @@ keywords:
   - 代理客户端
 ---
 
+<script setup>
+import DirectoryReviewFilter from '../.vuepress/components/DirectoryReviewFilter.vue'
+</script>
+
+<div class="directory-hero">
+
 # 机场、VPN、翻墙与加速器内容目录
 
 本站内容按“先分清工具类型—再确定需求—比较候选—最后短期实测”的路径组织。套餐、节点与活动数据会变化，阅读单项测评时请同时查看文章的数据日期和证据边界。
+
+<nav class="directory-jumps" aria-label="内容目录快捷入口">
+  <a href="#单项测评">浏览单项测评 <span aria-hidden="true">↓</span></a>
+  <a href="/posts/airport-price-ranking">机场套餐价格榜 <span aria-hidden="true">→</span></a>
+  <a href="/posts/airport-compare">机场横向对比 <span aria-hidden="true">→</span></a>
+</nav>
+
+</div>
+
+<div class="directory-grid">
+
+<section class="directory-panel" aria-labelledby="基础概念与关键词指南">
 
 ## 基础概念与关键词指南
 
@@ -24,6 +43,10 @@ keywords:
 - [加速器是什么？游戏加速器、VPN 与机场区别](/topics/accelerator)
 - [2026 VPN 与机场怎么选？](/posts/vpn)
 
+</section>
+
+<section class="directory-panel" aria-labelledby="选择、比较与测速">
+
 ## 选择、比较与测速
 
 - [机场套餐价格榜｜33 家月付与不限时套餐对比](/posts/airport-price-ranking)
@@ -32,45 +55,25 @@ keywords:
 - [机场测速方法：延迟、丢包与晚高峰稳定性怎么测](/posts/airport-speed-test)
 - [机场订阅链接泄露怎么办？重置、排查与安全保存](/posts/subscription-security)
 
+</section>
+
+<section class="directory-panel" aria-labelledby="客户端教程">
+
 ## 客户端教程
 
 - [Clash Mi：下载安装、导入订阅与节点切换](/posts/clash-mi)
 - [V2RayN：Windows 安装、导入订阅与代理设置](/posts/v2rayn)
 - [Shadowrocket：下载安装、导入订阅与节点切换](/posts/shadowrocket)
 
+</section>
+
+</div>
+
 ## 单项测评
 
-| 服务 | 测评入口 | 页面主要覆盖 |
-| --- | --- | --- |
-| 小明Cloud | [小明Cloud测评](/posts/xiaomingcloud) | 6 款套餐、设备限制、流量有效期与节点状态 |
-| 安迪 AnDy Cloud | [安迪机场测评](/posts/andy) | 6 款套餐、`ergs25` 六项验券、流量重置与客户端导入 |
-| 极速Cloud | [极速Cloud测评](/posts/jisucloud) | 12 款套餐、`ikds88` 五项验券、流量重置与客户端导入 |
-| 宝云 | [宝云机场评测](/posts/baoyun) | 套餐价格、`baoyun` 验券、流量包有效期与订阅导入 |
-| 九云 | [九云机场评测](/posts/jiuyun) | 套餐价格、优惠码、节点状态与订阅导入 |
-| 熊猫Cloud | [熊猫Cloud机场评测](/posts/pandacloud) | 套餐价格、`88888` 验券与订阅导入 |
-| 鲤云 | [鲤云机场套餐价格与优惠码](/posts/liyun) | 用户中心的 7 款套餐标价、18 个付款选项、验券提示与客户端入口 |
-| 锦云 | [锦云机场套餐价格与优惠码](/posts/jinyun) | 8 款套餐、19 个付款选项、`2026888` 验券与客户端导入 |
-| 一号 One | [一号 One 机场套餐价格与优惠码](/posts/yihao-one) | 7 款套餐、18 个付款选项、`yihao` 公告与客户端导入 |
-| 稳连云 | [稳连云套餐价格与优惠码](/posts/wenlianyun) | 6 款套餐、付款周期、`wenlian` 验券说明与客户端入口 |
-| 秒秒云 | [秒秒云套餐价格与优惠码](/posts/miaomiaoyun) | 7 款套餐、已验券价格、客户端支持与订阅建议 |
-| 光年梯 | [光年梯机场测评](/posts/guangnianti) | 套餐价格、`sell75` 首单优惠和节点表现；常规套餐仅支持官方客户端 |
-| 山水云 | [山水云机场测评](/posts/shanshuiyun) | 8 款套餐、2026888 优惠码、五地节点与第三方测速 |
-| 环球梯 | [环球梯机场测评](/posts/huanqiuti) | 12 款套餐、HQ66 优惠码与五地节点测速 |
-| 榴莲云 | [榴莲云机场测评](/posts/liulianyun) | 套餐价格、优惠码、节点分布与测速 |
-| 大佬云 | [大佬云机场测评](/posts/dalaoyun) | 套餐价格、流量与客户端 |
-| 闪电鼠 | [闪电鼠机场测评](/posts/shandianshu) | 套餐价格、流量与节点 |
-| 边缘节点 | [边缘节点套餐与节点测评](/posts/bianyunnode) | 套餐、单位流量成本、节点状态、客户端 |
-| COCODUCK | [COCODUCK 套餐与客户端测评](/posts/cocoduck) | 套餐、客户端、教程与购买规则 |
-| Firefly | [Firefly 套餐与节点测评](/posts/firefly) | 套餐、节点状态、客户端与技术支持 |
-| 光速云 | [光速云套餐与节点测评](/posts/guangsuyun) | 套餐、节点协议、客户端与页面状态 |
-| 快狸 | [快狸套餐与节点测评](/posts/kuaili) | 套餐、单位流量成本、节点与客户端 |
-| 全球云 | [全球云套餐与节点测评](/posts/quanqiuyun) | 套餐、节点、客户端与页面数据差异 |
-| 速界 | [速界套餐与流量测评](/posts/sujie) | 套餐、节点、客户端与流量差异 |
-| U1s1 | [U1s1 套餐与客户端测评](/posts/u1s1) | 套餐、节点状态、客户端与知识库 |
-| 网际快车 | [网际快车流量包测评](/posts/wangjikuaiche) | 日享套餐、长期流量包、节点倍率 |
-| 唯兔云 | [唯兔云套餐与节点测评](/posts/weituyun) | 套餐、节点状态、客户端与优惠信息 |
-| 无忧链接 | [无忧链接套餐与节点测评](/posts/wuyou) | 套餐、节点状态、客户端与技术支持 |
-| XXYUN | [XXYUN 套餐与客户端测评](/posts/xxyun) | 套餐、客户端限制、节点与后台差异 |
+<DirectoryReviewFilter />
+
+<section class="directory-note" aria-labelledby="阅读测评时重点核对">
 
 ## 阅读测评时重点核对
 
@@ -82,3 +85,5 @@ keywords:
 6. 购买入口是否包含推广关系披露。
 
 关于信息来源、更新和纠错方式，参见[关于本站](/about)。
+
+</section>

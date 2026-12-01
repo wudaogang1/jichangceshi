@@ -1,23 +1,18 @@
 import { viteBundler } from '@vuepress/bundler-vite'
 import { defaultTheme } from '@vuepress/theme-default'
 import { defineUserConfig } from 'vuepress'
-import { readFileSync } from 'node:fs'
 import { readFile, writeFile } from 'node:fs/promises'
 import { relative, sep } from 'node:path'
 import { setLocalImageSize, socialImageMetadata } from './image-seo.js'
-import { mobileNavigationPlugin } from './mobile-navigation.js'
+import newsUpdatesPlugin from './newsUpdatesPlugin.js'
+import { reviewCatalog } from './components/reviewCatalog.js'
 
 const SITE_URL = 'https://jichangceshi.com'
 const SITE_NAME = '机场测试'
 const SITE_DESCRIPTION =
   '面向中文用户的机场测评、VPN 选择、翻墙术语、网络加速器区别、节点测速与客户端教程，强调可核对数据和短周期实测。'
 
-const catalog = readFileSync(new URL('../posts/README.md', import.meta.url), 'utf8')
-const reviewSection = catalog.split(/^## 单项测评\r?$/mu)[1]?.split(/^## /mu)[0] ?? ''
-const reviewCount = new Set(
-  [...reviewSection.matchAll(/^\|[^|\n]+\|\s*\[[^\]\n]+\]\((\/posts\/[\w-]+)\)\s*\|/gmu)]
-    .map(([, path]) => path),
-).size
+const collectionPaths = new Set(['/posts/', '/topics/', '/rankings/', '/reports/', '/deals/', '/risks/', '/news/'])
 
 const organization = {
   '@type': 'Organization',
@@ -153,7 +148,7 @@ export default defineUserConfig({
   description: SITE_DESCRIPTION,
   head: [
     ...analyticsHead,
-    ['meta', { name: 'theme-color', content: '#2563eb' }],
+    ['meta', { name: 'theme-color', content: '#f3f7f7' }],
     ['link', { rel: 'icon', href: '/images/logo.svg', type: 'image/svg+xml' }],
     ...verificationHead,
   ],
@@ -163,7 +158,7 @@ export default defineUserConfig({
     cleanUrlPlugin,
     guangniantiLoadingPlugin,
     editorialMetadataPlugin,
-    mobileNavigationPlugin,
+    newsUpdatesPlugin,
   ],
   extendsMarkdown: (md) => {
     const renderImage =
@@ -187,35 +182,17 @@ export default defineUserConfig({
     editLink: false,
     contributors: false,
     lastUpdated: false,
+    navbarLabel: '站点导航',
     navbar: [
-      { text: '机场推荐', link: '/posts/airport-compare' },
-      { text: '内容目录', link: '/posts/' },
-      {
-        text: '概念指南',
-        children: [
-          { text: '四类工具怎么区分', link: '/topics/' },
-          { text: '机场是什么', link: '/topics/airport' },
-          { text: '翻墙是什么', link: '/topics/fanqiang' },
-          { text: '加速器是什么', link: '/topics/accelerator' },
-        ],
-      },
-      {
-        text: '选择与测评',
-        children: [
-          { text: 'VPN 与机场怎么选', link: '/posts/vpn' },
-          { text: '机场测速方法', link: '/posts/airport-speed-test' },
-        ],
-      },
-      {
-        text: '客户端教程',
-        children: [
-          { text: 'Clash Mi', link: '/posts/clash-mi' },
-          { text: 'V2RayN', link: '/posts/v2rayn' },
-          { text: 'Shadowrocket', link: '/posts/shadowrocket' },
-        ],
-      },
-      { text: '关于本站', link: '/about' },
-      { text: '联系方式', link: 'https://t.me/sellvpn000' },
+      { text: '首页', link: '/' },
+      { text: '机场排行', link: '/rankings/' },
+      { text: '月度报告', link: '/reports/' },
+      { text: '优惠记录', link: '/deals/' },
+      { text: '风险记录', link: '/risks/' },
+      { text: '测评方法', link: '/about' },
+      { text: '工具', link: '/tools/' },
+      { text: '站内动态', link: '/news/' },
+      { text: '提交测评', link: '/submit/' },
     ],
     sidebar: {
       '/topics/': [
@@ -247,6 +224,8 @@ export default defineUserConfig({
           collapsible: true,
           children: [
             { text: '全部内容', link: '/posts/' },
+            { text: '机场排行与筛选', link: '/rankings/' },
+            { text: '机场套餐价格榜', link: '/posts/airport-price-ranking' },
             { text: '机场、VPN 与加速器区别', link: '/topics/' },
             { text: '机场推荐与对比', link: '/posts/airport-compare' },
             { text: 'VPN 与机场怎么选', link: '/posts/vpn' },
@@ -270,26 +249,9 @@ export default defineUserConfig({
           text: '单项测评',
           collapsible: true,
           children: [
-            { text: '小明Cloud', link: '/posts/xiaomingcloud' },
-            { text: '光年梯', link: '/posts/guangnianti' },
-            { text: '环球梯', link: '/posts/huanqiuti' },
-            { text: '榴莲云', link: '/posts/liulianyun' },
-            { text: '大佬云', link: '/posts/dalaoyun' },
-            { text: '闪电鼠', link: '/posts/shandianshu' },
-            { text: '边缘节点', link: '/posts/bianyunnode' },
-            { text: 'COCODUCK', link: '/posts/cocoduck' },
-            { text: 'Firefly', link: '/posts/firefly' },
-            { text: '光速云', link: '/posts/guangsuyun' },
-            { text: '快狸', link: '/posts/kuaili' },
-            { text: '全球云', link: '/posts/quanqiuyun' },
-            { text: '速界', link: '/posts/sujie' },
-            { text: 'U1s1', link: '/posts/u1s1' },
-            { text: '网际快车', link: '/posts/wangjikuaiche' },
-            { text: '唯兔云', link: '/posts/weituyun' },
-            { text: '无忧链接', link: '/posts/wuyou' },
-            { text: 'XXYUN', link: '/posts/xxyun' },
+            ...reviewCatalog.map(({ name, path }) => ({ text: name, link: path })),
             {
-              text: `查看全部 ${reviewCount} 家机场测评`,
+              text: `查看全部 ${reviewCatalog.length} 家机场测评`,
               link: '/posts/#单项测评',
             },
           ],
@@ -302,6 +264,7 @@ export default defineUserConfig({
     toggleColorMode: '切换配色',
     toggleSidebar: '切换目录',
     themePlugins: {
+      activeHeaderLinks: false,
       git: { changelog: false },
       seo: {
         canonical: (page) => isNotFound(page) ? null : pageUrl(page),
@@ -345,10 +308,7 @@ export default defineUserConfig({
           if (!isArticle(page)) {
             return {
               ...jsonLd,
-              '@type':
-                page.path === '/posts/' || page.path === '/topics/'
-                  ? 'CollectionPage'
-                  : 'WebPage',
+              '@type': collectionPaths.has(page.path) ? 'CollectionPage' : 'WebPage',
               '@id': `${url}#webpage`,
               url,
               description: page.frontmatter.description,

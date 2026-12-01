@@ -21,11 +21,15 @@ faqs:
     answer: 秒秒云、安迪 AnDy Cloud 和极速Cloud 的测评记录了相关导入入口。光年梯常规套餐和 XXYUN 的在测套餐均要求使用官方客户端。购买前请核对所选套餐和客户端版本。
 ---
 
+<script setup>
+import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
+</script>
+
 # 2026 机场推荐｜29 家机场套餐价格、流量与客户端对比
 
 **预算低可以先看宝云和小明Cloud，偶尔用可以比较网际快车和九云，常用 Clash 或 Shadowrocket 可以看秒秒云和安迪 AnDy Cloud。** 这些候选分别按初次支付金额、流量有效期和已核对的导入入口选出。
 
-本页汇总本站的 **29 家单项测评**，另附 **4 家有套餐记录的机场**。每家都列出适合的用法、购买前要核对的条件和数据日期。对比表于 **2026 年 11 月 25 日**更新，套餐记录来自 8 月和 11 月。
+主表汇总本站的 **29 家单项测评**，补充表列出 **4 家机场的套餐记录**，其中 3 家可查看单项测评。每家都列出适合的用法、购买前要核对的条件和数据日期。套餐记录来自 2026 年 8 月和 11 月。
 
 [按需求选](#按使用需求挑机场) · [看全部套餐对比](#机场套餐对比与选购建议) · [查看购买前检查项](#购买前怎么核对)
 
@@ -50,6 +54,8 @@ faqs:
 
 ### 11 月有价格或套餐记录的 19 家
 
+<CompareTableFilter label="11 月套餐" :provider-column="0" :price-column="1">
+
 | 机场测评 | 代表套餐 | 适合与限制 | 记录 |
 | --- | --- | --- | --- |
 | [宝云](/posts/baoyun)<br><AirportInvite provider="baoyun" aria-label="宝云邀请注册">邀请注册</AirportInvite> | ¥4/月 · 200GB/月 | 两台设备的低价月付，验券 ¥3.20。另有 365 天流量包，后台有效期显示有出入。 | 11 月 16 日 |
@@ -72,9 +78,13 @@ faqs:
 | [光年梯](/posts/guangnianti)<br><AirportInvite provider="guangnianti" aria-label="光年梯邀请注册">邀请注册</AirportInvite> | ¥18/月 · 110GB/月 | 接受官方客户端可试入门档，首单验券 ¥13.50。常规套餐暂未提供通用订阅。 | 11 月 12 日 |
 | [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 一次付 · 20GB 不限时 | 少量备用可先看 20GB 档。¥28/30 天的 60GB 日享额度每日清零，部分线路有扣量倍率。 | 11 月 4 日 |
 
+</CompareTableFilter>
+
 ### 沿用 8 月站内记录的 10 家
 
 下表保留历史报价供比对。限时档、设备支持和特殊套餐规则购买前均需复核。
+
+<CompareTableFilter label="8 月套餐" :provider-column="0" :price-column="1">
 
 | 机场测评 | 代表套餐 | 适合与限制 | 本站标价记录日期 |
 | --- | --- | --- | --- |
@@ -89,16 +99,22 @@ faqs:
 | [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥20/月 · 120GB/月 | 使用 Linux 或软路由可先查知识库。另有 ¥96/年、60GB/月档。 | 8 月 3 日 |
 | [Firefly](/posts/firefly)<br><AirportInvite provider="firefly" aria-label="Firefly邀请注册">邀请注册</AirportInvite> | ¥25/月 · 150GB/月 | 可比较常规月付和 ¥100 买 100GB 的不限时包。专线宣传与长期表现待验证。 | 8 月 3 日 |
 
+</CompareTableFilter>
+
 ## 4 家补充套餐记录
 
-以下套餐已有核查记录，暂无独立测评。各行提供对应机场的邀请注册入口。
+下表补充了 4 家机场在 11 月核对的套餐。极速123、神行加速和云界线的单项测评附有价格与验券记录。
+
+<CompareTableFilter label="补充套餐" :provider-column="0" :price-column="1">
 
 | 机场 | 记录套餐 | 适合与限制 | 记录 |
 | --- | --- | --- | --- |
 | 杏花云<br><AirportInvite provider="xinghuayun" aria-label="杏花云邀请注册">邀请注册</AirportInvite> | ¥3/月 · 200GB/月 | 两台设备的低价轻量档。¥20 一次付的 1000GB 按商品卡为 365 天总量，仪表盘有效期显示有出入。 | 11 月 18 日 |
-| 极速123<br><AirportInvite provider="jisu123" aria-label="极速123邀请注册">邀请注册</AirportInvite> | ¥15.99/月 · 标称 1200G/月 | 按 6 倍扣量折合约 200GB/月，首单验券 ¥12.79。适合能接受倍率的固定月用量。 | 11 月 17 日 |
-| 神行加速<br><AirportInvite provider="shenxing" aria-label="神行加速邀请注册">邀请注册</AirportInvite> | ¥19.88/月 · 100GB/月 | 适合先试常用节点的新用户，验券 ¥13.92。¥96 年付档每 30 天刷新 60GB。 | 11 月 7 日 |
-| 云界线<br><AirportInvite provider="yunjiexian" aria-label="云界线邀请注册">邀请注册</AirportInvite> | ¥19.88/月 · 130GB/月 | 可用低档月付验证常用地区，首单验券 ¥13.92。¥96 年付小包本次未通过验券。 | 11 月 4 日 |
+| [极速123](/posts/jisu123)<br><AirportInvite provider="jisu123" aria-label="极速123邀请注册">邀请注册</AirportInvite> | ¥15.99/月 · 标称 1200G/月 | 按 6 倍扣量折合约 200GB/月，首单验券 ¥12.79。适合能接受倍率的固定月用量。 | 11 月 17 日 |
+| [神行加速](/posts/shenxing)<br><AirportInvite provider="shenxing" aria-label="神行加速邀请注册">邀请注册</AirportInvite> | ¥19.88/月 · 100GB/月 | 适合先试常用节点的新用户，验券 ¥13.92。¥96 年付档每 30 天刷新 60GB。 | 11 月 7 日 |
+| [云界线](/posts/yunjiexian)<br><AirportInvite provider="yunjiexian" aria-label="云界线邀请注册">邀请注册</AirportInvite> | ¥19.88/月 · 130GB/月 | 可用低档月付验证常用地区，首单验券 ¥13.92。¥96 年付小包本次未通过验券。 | 11 月 4 日 |
+
+</CompareTableFilter>
 
 ## 购买前怎么核对
 

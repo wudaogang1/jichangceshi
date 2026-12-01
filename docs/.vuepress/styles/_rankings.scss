@@ -1,0 +1,376 @@
+.ranking-directory .vp-page > [vp-content] {
+  box-sizing: border-box;
+  width: min(var(--site-width), calc(100% - 2 * var(--site-gutter)));
+  max-width: none;
+  padding: clamp(1rem, 3vw, 1.65rem) 0 0;
+}
+
+.ranking-directory .rankings-dashboard {
+  display: grid;
+  gap: 1.05rem;
+  color: var(--site-c-ink);
+}
+
+.ranking-directory .rankings-dashboard :is(h1, h2, p) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ranking-directory .rankings-dashboard h2 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.rankings-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  gap: 1.35rem;
+  align-items: center;
+  padding: clamp(1.2rem, 4vw, 2.5rem);
+  border: 1px solid var(--site-c-border);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 100% 0%, var(--vp-c-accent-soft), transparent 66%),
+    var(--site-c-card);
+}
+
+.ranking-directory .rankings-hero h1 {
+  color: var(--site-c-ink);
+  font-size: clamp(2rem, 4.4vw, 3.5rem);
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
+.ranking-directory .rankings-hero h1 + p {
+  margin-block-start: 0.72rem;
+  color: var(--site-c-muted);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.rankings-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.48rem 1rem;
+  margin-block-start: 0.85rem;
+}
+
+.rankings-hero-links a,
+.rankings-results-heading > a {
+  color: var(--vp-c-accent);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.rankings-hero dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  border: 1px solid var(--site-c-border);
+  border-radius: 12px;
+  background: var(--site-c-card);
+}
+
+.rankings-hero dl > div {
+  min-width: 0;
+  padding: 0.75rem 0.85rem;
+}
+
+.rankings-hero dl > div + div {
+  border-inline-start: 1px solid var(--site-c-border);
+}
+
+.rankings-hero dt {
+  color: var(--site-c-muted);
+  font-size: 0.75rem;
+}
+
+.rankings-hero dd {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.25rem, 2.6vw, 1.8rem);
+  font-weight: 780;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.rankings-hero dd span,
+.rankings-hero .rankings-latest {
+  font-size: 0.82rem;
+}
+
+.rankings-hero .rankings-latest {
+  overflow-wrap: anywhere;
+}
+
+.rankings-dashboard .panel {
+  min-width: 0;
+  border: 1px solid var(--site-c-border);
+  border-radius: 14px;
+  background: var(--site-c-card);
+  box-shadow: var(--site-shadow-sm);
+}
+
+.rankings-filter {
+  padding: clamp(0.9rem, 2.5vw, 1.5rem);
+}
+
+.rankings-filter form {
+  margin-block-start: 1rem;
+}
+
+.rankings-filter .provider-capability-filters {
+  margin-block: 0.8rem 0;
+  padding: 0.85rem 0;
+  border-block: 1px solid var(--site-c-border);
+}
+
+.rankings-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.55rem;
+  align-items: center;
+  margin-block-start: 0.7rem;
+  color: var(--site-c-muted);
+  font-size: 0.79rem;
+}
+
+.rankings-presets button,
+.rankings-pager button {
+  min-height: 2.2rem;
+  padding: 0.28rem 0.62rem;
+  border: 1px solid var(--site-c-border);
+  border-radius: 7px;
+  background: var(--site-c-card);
+  color: var(--vp-c-accent);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.rankings-presets button:hover,
+.rankings-pager button:hover:not(:disabled),
+.rankings-pager button[aria-current='page'] {
+  border-color: var(--vp-c-accent);
+  background: var(--vp-c-accent-soft);
+}
+
+.rankings-filter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+  padding-block-start: 0.65rem;
+}
+
+.rankings-filter-actions > div {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.ranking-directory .rankings-share-status {
+  margin-block-start: 0.6rem;
+}
+
+.rankings-share-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.65rem;
+  margin-block-start: 0.38rem;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--site-c-border);
+  border-radius: 7px;
+  background: var(--site-c-surface);
+  color: var(--site-c-ink);
+  font: inherit;
+}
+
+.rankings-results-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem clamp(0.8rem, 2vw, 1.45rem);
+}
+
+.rankings-results-heading h2,
+.rankings-results {
+  scroll-margin-block-start: calc(var(--navbar-height) + 1rem);
+}
+
+.ranking-directory .rankings-dashboard .rankings-results-heading h2 + p {
+  margin-block-start: 0.28rem;
+  color: var(--site-c-muted);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.ranking-directory .rankings-table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.rankings-table :is(th, td) {
+  padding: 0.7rem 0.65rem;
+  border: 0;
+  border-block: 1px solid var(--site-c-border);
+  background: var(--site-c-card);
+  text-align: start;
+  vertical-align: middle;
+}
+
+.rankings-table :is(th, td):first-child {
+  padding-inline-start: clamp(0.8rem, 2vw, 1.45rem);
+}
+
+.rankings-table :is(th, td):last-child {
+  padding-inline-end: clamp(0.8rem, 2vw, 1.45rem);
+  text-align: end;
+}
+
+.rankings-table thead th {
+  background: var(--site-c-surface);
+  color: var(--site-c-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.rankings-table tbody tr:hover :is(th, td) {
+  background: color-mix(in srgb, var(--site-c-card) 66%, var(--site-c-surface));
+}
+
+.rankings-index,
+.rankings-table time {
+  color: var(--site-c-muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rankings-provider {
+  display: flex;
+  gap: 0.62rem;
+  align-items: center;
+}
+
+.rankings-provider a,
+.rankings-price {
+  color: var(--site-c-ink);
+  font-weight: 760;
+}
+
+.rankings-table .dashboard-report-link {
+  text-decoration: none;
+}
+
+.rankings-price {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rankings-provider small,
+.rankings-price-note {
+  display: block;
+  margin-block-start: 0.16rem;
+  color: var(--site-c-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.rankings-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.rankings-tags span {
+  padding: 0.16rem 0.42rem;
+  border-radius: 5px;
+  background: var(--vp-c-accent-soft);
+  color: var(--vp-c-accent);
+  font-size: 0.73rem;
+  line-height: 1.4;
+}
+
+.rankings-table td.rankings-empty {
+  padding-block: 1.7rem;
+  color: var(--site-c-muted);
+  text-align: center;
+}
+
+.rankings-pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+  padding: 0.9rem 0.6rem;
+  font-size: 0.84rem;
+}
+
+.rankings-pager button {
+  min-width: 2.35rem;
+}
+
+.rankings-pager button:disabled {
+  opacity: 0.63;
+  cursor: default;
+}
+
+@media (max-width: 830px) {
+  .rankings-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rankings-hero dl {
+    width: min(100%, 28rem);
+  }
+}
+
+@media (max-width: 700px) {
+  .rankings-table .rankings-capability-column {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .rankings-hero dl > div {
+    padding-inline: 0.55rem;
+  }
+
+  .rankings-table .rankings-date-column {
+    display: none;
+  }
+
+  .rankings-table :is(th, td) {
+    padding-inline: 0.34rem;
+  }
+
+  .rankings-table :is(th, td):first-child {
+    padding-inline-start: 0.45rem;
+  }
+
+  .rankings-table :is(th, td):last-child {
+    padding-inline-end: 0.45rem;
+  }
+
+  .rankings-provider {
+    gap: 0.42rem;
+  }
+
+  .rankings-provider .provider-logo {
+    --provider-logo-size: 1.65rem;
+  }
+
+  .rankings-provider small,
+  .rankings-price-note {
+    font-size: 0.68rem;
+  }
+}

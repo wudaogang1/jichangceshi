@@ -4,6 +4,7 @@ description: 分清机场、翻墙、VPN、代理客户端和网络加速器的�
 date: 2026-08-07
 updated: 2026-08-07
 lang: zh-CN
+pageClass: topic-directory
 keywords:
   - 机场
   - 翻墙
@@ -13,13 +14,24 @@ keywords:
   - VPN和加速器区别
 ---
 
+<div class="directory-hero">
+
 # 机场、翻墙、VPN、加速器有什么区别？
 
 “机场”“翻墙”“VPN”和“加速器”在中文网络讨论中经常指向相近需求，但它们并不是同一层级的概念。**翻墙描述目的或行为，VPN 是一种网络技术与产品形态，机场通常指代理订阅服务，加速器则是按使用场景包装的网络优化产品。**
 
 如果不先分清这些词，很容易把客户端当成线路、把游戏加速器当成全局代理，或者因为产品名称里写着“VPN”就默认它具备完整的隐私保护能力。
 
+<nav class="directory-jumps" aria-label="概念指南快捷入口">
+  <a href="#四类关键词快速对照">快速对照 <span aria-hidden="true">↓</span></a>
+  <a href="#按搜索目的选择入口">按需求阅读 <span aria-hidden="true">↓</span></a>
+</nav>
+
+</div>
+
 ## 四类关键词快速对照
+
+<div class="directory-table" role="region" aria-labelledby="四类关键词快速对照" tabindex="0">
 
 | 关键词 | 通常指什么 | 用户实际在找什么 | 需要优先核对 |
 | --- | --- | --- | --- |
@@ -27,6 +39,8 @@ keywords:
 | 翻墙 | 绕过网络访问限制的通俗说法，不是具体产品 | 工具类型、连接方法、风险和安全注意事项 | 所在地规则、软件来源、账号与订阅安全 |
 | VPN | 加密隧道技术，也常指带自有客户端的商业服务 | 隐私、公共网络保护、远程接入或跨地区连接 | 主体、日志政策、客户端权限、断线保护 |
 | 加速器 | 针对游戏、跨地区网络或特定应用优化线路的产品 | 降低延迟、减少丢包、改善特定目标的连接 | 加速范围、目标地区、路由方式、是否全局代理 |
+
+</div>
 
 ## 它们之间是什么关系？
 
@@ -42,21 +56,41 @@ keywords:
 
 ## 按搜索目的选择入口
 
+<div class="directory-grid">
+
+<section class="directory-panel" aria-labelledby="想了解-机场是什么">
+
 ### 想了解“机场是什么”
 
 阅读[机场是什么：订阅、节点、协议与客户端关系](/topics/airport)。如果已经有候选，再查看[2026 机场横向对比](/posts/airport-compare)，不要只按最低价格排序。
+
+</section>
+
+<section class="directory-panel" aria-labelledby="想比较-vpn-与机场">
 
 ### 想比较 VPN 与机场
 
 阅读[VPN 与机场怎么选](/posts/vpn)。这类问题的核心不是哪个名称更高级，而是你是否更重视自有客户端与隐私说明，还是节点灵活度与多平台配置。
 
+</section>
+
+<section class="directory-panel" aria-labelledby="正在搜索-翻墙软件-或-翻墙教程">
+
 ### 正在搜索“翻墙软件”或“翻墙教程”
 
 先阅读[翻墙是什么：工具类型、安全与使用边界](/topics/fanqiang)。本文把通俗说法拆成产品、客户端、线路和行为四个层次，避免从来源不明的下载页面直接安装软件。
 
+</section>
+
+<section class="directory-panel" aria-labelledby="想找游戏或网络加速器">
+
 ### 想找游戏或网络加速器
 
 阅读[加速器是什么：游戏加速、VPN 与机场区别](/topics/accelerator)。加速器是否有效取决于目标应用、网络运营商、距离和拥塞情况，不能仅凭峰值带宽判断。
+
+</section>
+
+</div>
 
 ## 一个更可靠的选择流程
 
@@ -64,8 +98,12 @@ keywords:
 
 购买后用相同设备、相同宽带和相同时段测试 24—48 小时。记录延迟、丢包、抖动、连接失败与恢复时间，而不是只保留一次最高测速。具体操作可参考[机场测速方法](/posts/airport-speed-test)。
 
+<section class="directory-note" aria-labelledby="安全与合规提醒">
+
 ## 安全与合规提醒
 
 网络服务的合法性和可用性取决于所在地、用途和适用规则。购买或使用前，应确认符合当地法律法规以及单位、学校或网络提供方的政策。不要把任何工具视为绝对匿名，也不要在来源不明的软件中输入重要账号或授予不必要的设备权限。
 
 订阅链接通常相当于访问凭据。不要公开分享二维码、配置文件或包含订阅地址的截图；如果已经泄露，请参考[订阅链接安全指南](/posts/subscription-security)。
+
+</section>
