@@ -31,6 +31,7 @@ const logos = {
   '/posts/wangjikuaiche': '/images/provider-logos/wangjikuaiche.png',
   '/posts/weituyun': '/images/provider-logos/weituyun.png',
   '/posts/wenlianyun': '/images/wenlianyun-logo.svg',
+  '/posts/wuyou': '/images/provider-logos/wuyou.jpg',
   '/posts/xiaomingcloud': '/images/provider-logos/xiaomingcloud.png',
   '/posts/xxyun': '/images/provider-logos/xxyun.png',
   '/posts/yihao-one': '/images/yihao-one-logo.svg',
