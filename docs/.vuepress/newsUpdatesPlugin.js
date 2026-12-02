@@ -1,4 +1,5 @@
 const articleCategories = {
+  '/posts/telegram-jisou': '工具指南',
   '/posts/airport-compare': '套餐对比',
   '/posts/airport-price-ranking': '套餐对比',
   '/posts/vpn': '概念指南',

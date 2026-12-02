@@ -2,7 +2,7 @@
 title: 机场、VPN、翻墙与加速器内容目录
 description: 按机场测评、VPN选择、翻墙术语、网络加速器区别、客户端教程和订阅安全分组浏览 jichangceshi.com 全部中文内容。
 date: 2026-08-04
-updated: 2026-11-25
+updated: 2026-12-02
 lang: zh-CN
 pageClass: content-directory
 keywords:
@@ -57,13 +57,14 @@ import DirectoryReviewFilter from '../.vuepress/components/DirectoryReviewFilter
 
 </section>
 
-<section class="directory-panel" aria-labelledby="客户端教程">
+<section class="directory-panel" aria-labelledby="客户端与工具指南">
 
-## 客户端教程
+## 客户端与工具指南
 
 - [Clash Mi：下载安装、导入订阅与节点切换](/posts/clash-mi)
 - [V2RayN：Windows 安装、导入订阅与代理设置](/posts/v2rayn)
 - [Shadowrocket：下载安装、导入订阅与节点切换](/posts/shadowrocket)
+- [Telegram 极搜停运说明与三个搜索机器人平替](/posts/telegram-jisou)
 
 </section>
 
