@@ -72,7 +72,7 @@ const providers = new Map(Object.entries({
   kuaili: ['clash', ...regions],
   quanqiuyun: ['clash', 'shadowrocket', 'official-app', 'no-expiry', ...regions],
   sujie: [...regions],
-  u1s1: ['hong-kong'],
+  u1s1: ['subscription', 'no-expiry', ...regions],
   wangjikuaiche: ['clash', 'shadowrocket', 'subscription', 'no-expiry', ...regions],
   weituyun: ['no-expiry', ...regions],
   wuyou: ['no-expiry', ...regions],

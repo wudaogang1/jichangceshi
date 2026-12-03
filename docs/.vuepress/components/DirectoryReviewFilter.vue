@@ -6,6 +6,7 @@ import ProviderLogo from './ProviderLogo.vue'
 import { capabilitySearchText, matchesCapabilities } from './providerCapabilities.js'
 
 const reviews = [
+  ['U1s1', 'u1s1', '7 款套餐价格、150GB 月付验券、五地节点状态与客户端入口', 'U1s1 机场测评'],
   ['小明Cloud', 'xiaomingcloud', '6 款套餐、设备限制、流量有效期与节点状态', '小明Cloud测评'],
   ['安迪 AnDy Cloud', 'andy', '6 款套餐、`ergs25` 六项验券、流量重置与客户端导入', '安迪机场测评'],
   ['极速Cloud', 'jisucloud', '12 款套餐、`ikds88` 五项验券、流量重置与客户端导入', '极速Cloud测评'],
@@ -33,7 +34,6 @@ const reviews = [
   ['快狸', 'kuaili', '套餐、单位流量成本、节点与客户端', '快狸套餐与节点测评'],
   ['全球云', 'quanqiuyun', '套餐、节点、客户端与页面数据差异', '全球云套餐与节点测评'],
   ['速界', 'sujie', '套餐、节点、客户端与流量差异', '速界套餐与流量测评'],
-  ['U1s1', 'u1s1', '套餐、节点状态、客户端与知识库', 'U1s1 套餐与客户端测评'],
   ['网际快车', 'wangjikuaiche', '日享套餐、长期流量包、节点倍率', '网际快车流量包测评'],
   ['唯兔云', 'weituyun', '套餐、节点状态、客户端与优惠信息', '唯兔云套餐与节点测评'],
   ['无忧链接', 'wuyou', '套餐、节点状态、客户端与技术支持', '无忧链接套餐与节点测评'],

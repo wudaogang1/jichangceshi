@@ -122,7 +122,7 @@ export const reviewCatalog = [
   },
   {
     name: 'U1s1', path: '/posts/u1s1',
-    price: 20, focus: '120GB 月付 · 客户端与节点状态', date: '2026-08-04',
+    price: 24.5, focus: '150GB 月付 · 288GB 不限时包', date: '2026-12-02',
   },
   {
     name: '网际快车', path: '/posts/wangjikuaiche',

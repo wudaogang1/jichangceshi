@@ -2,7 +2,7 @@
 title: 2026 机场套餐价格榜｜33 家月付与不限时套餐对比
 description: 33 家机场套餐价格从低到高排列，记录标价 ¥3–¥25。比较低价月付机场、不限时流量包和年付成本，附流量、计费周期与报价日期。
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-02
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -24,7 +24,7 @@ keywords:
 
 每家列一款记录中能独立购买的最低价套餐，按单次付款的商品原价从低到高排列。表中价格为优惠前金额。需搭配主套餐的流量加油包不计入起步价，年付月均价在下文单独计算。流量一栏沿用商品标称额度，采用多倍扣量的线路会更早用完额度。
 
-表中为 **2026 年 8 月及 11 月的历史报价**，日期指各套餐的记录时间。限时档、新人体验档的购买资格需在结算时复核。表中的站内链接对应 29 篇单项测评。杏花云、极速123、神行加速和云界线为补充记录，可通过表内入口注册。
+表中为 **2026 年 8 月、11 月和 12 月的报价**，日期指各套餐的记录时间。限时档、新人体验档的购买资格需在结算时复核。表中的站内链接对应 29 篇单项测评。杏花云、极速123、神行加速和云界线为补充记录，可通过表内入口注册。
 
 <AffiliateDisclosure />
 
@@ -61,7 +61,7 @@ keywords:
 | <AirportInvite provider="shenxing" aria-label="神行加速邀请注册">神行加速<br>邀请注册</AirportInvite> | ¥19.88/月 | 100GB/月 | 11 月 7 日 |
 | <AirportInvite provider="yunjiexian" aria-label="云界线邀请注册">云界线<br>邀请注册</AirportInvite> | ¥19.88/月 | 130GB/月 | 11 月 4 日 |
 | [全球云](/posts/quanqiuyun)<br><AirportInvite provider="quanqiuyun" aria-label="全球云邀请注册">邀请注册</AirportInvite> | ¥20/月 | 120GB/月 | 8 月 2 日 |
-| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥20/月 | 120GB/月 | 8 月 3 日 |
+| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 | 150GB/月 | 12 月 2 日 |
 | [Firefly](/posts/firefly)<br><AirportInvite provider="firefly" aria-label="Firefly邀请注册">邀请注册</AirportInvite> | ¥25/月 | 150GB/月 | 8 月 3 日 |
 
 ## 10 元以内的低价月付机场怎么选？
