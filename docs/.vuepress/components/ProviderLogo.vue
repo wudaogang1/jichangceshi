@@ -21,6 +21,7 @@ const logos = {
   '/posts/guangsuyun': '/images/provider-logos/guangsuyun.png',
   '/posts/huanqiuti': '/images/provider-logos/huanqiuti.webp',
   '/posts/jisu123': '/images/provider-logos/jisu123.png',
+  '/posts/jisucloud': '/images/provider-logos/jisucloud.svg',
   '/posts/kuaili': '/images/provider-logos/kuaili.png',
   '/posts/liulianyun': '/images/provider-logos/liulianyun.webp',
   '/posts/miaomiaoyun': '/images/provider-logos/miaomiaoyun.png',
