@@ -309,6 +309,8 @@
   display: flex;
   gap: 0.68rem;
   align-items: center;
+  color: var(--site-c-ink);
+  font-weight: 730;
 }
 
 .dashboard-mark {
@@ -337,16 +339,6 @@
 .dashboard-mark[data-tone='amber'] {
   background: #f8efda;
   color: #805815;
-}
-
-.dashboard-provider a {
-  display: inline-block;
-  color: var(--site-c-ink);
-  font-weight: 730;
-}
-
-.dashboard-provider a:hover {
-  color: var(--vp-c-accent);
 }
 
 .dashboard-provider small,

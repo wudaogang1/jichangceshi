@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { RouteLink } from 'vuepress/client'
 import ProviderCapabilityFilters from './ProviderCapabilityFilters.vue'
-import ProviderLogo from './ProviderLogo.vue'
+import ProviderSiteLink from './ProviderSiteLink.vue'
 import SiteFooter from './SiteFooter.vue'
 import { findReviews, reviewBudgets, reviewCatalog as reviews, reviewSorts } from './reviewCatalog.js'
 
@@ -132,13 +132,7 @@ const questions = [
           <tbody>
             <tr v-for="review in visibleReviews" :key="review.path">
               <th scope="row">
-                <div class="dashboard-provider">
-                  <ProviderLogo :path="review.path" />
-                  <span>
-                    <RouteLink :to="review.path">{{ review.name }}</RouteLink>
-                    <small>{{ review.focus }}</small>
-                  </span>
-                </div>
+                <ProviderSiteLink class="dashboard-provider" :review="review" />
               </th>
               <td>
                 <span class="dashboard-price">¥{{ review.price }}</span>

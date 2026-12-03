@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { RouteLink, useRoute } from 'vuepress/client'
 import ProviderCapabilityFilters from './ProviderCapabilityFilters.vue'
-import ProviderLogo from './ProviderLogo.vue'
+import ProviderSiteLink from './ProviderSiteLink.vue'
 import { capabilityGroups, capabilityLabels } from './providerCapabilities.js'
 import { findReviews, reviewBudgets, reviewCatalog, reviewSorts } from './reviewCatalog.js'
 
@@ -175,13 +175,7 @@ async function shareFilters() {
           <tr v-for="(review, index) in visible" :key="review.path">
             <td class="rankings-index">{{ offset + index + 1 }}</td>
             <th scope="row">
-              <div class="rankings-provider">
-                <ProviderLogo :path="review.path" />
-                <div>
-                  <RouteLink :to="review.path">{{ review.name }}</RouteLink>
-                  <small>{{ review.focus }}</small>
-                </div>
-              </div>
+              <ProviderSiteLink class="rankings-provider" :review="review" />
             </th>
             <td><strong class="rankings-price">¥{{ review.price }}</strong><small v-if="review.priceNote" class="rankings-price-note">{{ review.priceNote }}</small></td>
             <td class="rankings-capability-column">
