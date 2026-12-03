@@ -6,7 +6,7 @@ import ProviderLogo from './ProviderLogo.vue'
 import { capabilitySearchText, matchesCapabilities } from './providerCapabilities.js'
 
 const reviews = [
-  ['U1s1', 'u1s1', '7 款套餐价格、150GB 月付验券、五地节点状态与客户端入口', 'U1s1 机场测评'],
+  ['U1s1', 'u1s1', '四款月付用小写 `u1s1` 验券、年付成本、五地节点与官方客户端', 'U1s1 机场深度测评'],
   ['小明Cloud', 'xiaomingcloud', '6 款套餐、设备限制、流量有效期与节点状态', '小明Cloud测评'],
   ['安迪 AnDy Cloud', 'andy', '6 款套餐、`ergs25` 六项验券、流量重置与客户端导入', '安迪机场测评'],
   ['极速Cloud', 'jisucloud', '12 款套餐、`ikds88` 五项验券、流量重置与客户端导入', '极速Cloud测评'],

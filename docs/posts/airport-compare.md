@@ -2,7 +2,7 @@
 title: 2026 机场推荐｜29 家机场套餐价格、流量与客户端对比
 description: 对比本站 29 家机场的套餐价格、流量、有效期和客户端。按低价月付、不限时备用、大流量和 Clash 订阅挑选，逐家标注核查日期、验券结果和使用限制。
 date: 2026-08-03
-updated: 2026-12-02
+updated: 2026-12-03
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -76,7 +76,7 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 | [闪电鼠](/posts/shandianshu)<br><AirportInvite provider="shandianshu" aria-label="闪电鼠邀请注册">邀请注册</AirportInvite> | ¥15/月 · 50GB/月（限时） | 用量接近 100GB 可比较性价版，验券 ¥13.92。不同地区测速读数有差异。 | 11 月 5 日 |
 | [榴莲云](/posts/liulianyun)<br><AirportInvite provider="liulianyun" aria-label="榴莲云邀请注册">邀请注册</AirportInvite> | ¥15/月 · 50GB/月 | 用量更大可看 140GB/月档，验券 ¥16.80。不同测试记录的节点样本有差异。 | 11 月 7 日 |
 | [光年梯](/posts/guangnianti)<br><AirportInvite provider="guangnianti" aria-label="光年梯邀请注册">邀请注册</AirportInvite> | ¥18/月 · 110GB/月 | 接受官方客户端可试入门档，首单验券 ¥13.50。常规套餐暂未提供通用订阅。 | 11 月 12 日 |
-| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 · 150GB/月 | 该档验券提示可用次数已用完。按量备用可选 ¥168 的 288GB 不限时包。 | 12 月 2 日 |
+| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 · 150GB/月 | 四款常规月付用小写 `u1s1` 验券均减 20%，150GB 月付预览 ¥19.60。288GB 不限时包 ¥168，此码不适用。 | 12 月 3 日 |
 | [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 一次付 · 20GB 不限时 | 少量备用可先看 20GB 档。¥28/30 天的 60GB 日享额度每日清零，部分线路有扣量倍率。 | 11 月 4 日 |
 
 </CompareTableFilter>

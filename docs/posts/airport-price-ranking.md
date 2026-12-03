@@ -2,7 +2,7 @@
 title: 2026 机场套餐价格榜｜33 家月付与不限时套餐对比
 description: 33 家机场套餐价格从低到高排列，记录标价 ¥3–¥25。比较低价月付机场、不限时流量包和年付成本，附流量、计费周期与报价日期。
 date: 2026-11-28
-updated: 2026-12-02
+updated: 2026-12-03
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -61,7 +61,7 @@ keywords:
 | <AirportInvite provider="shenxing" aria-label="神行加速邀请注册">神行加速<br>邀请注册</AirportInvite> | ¥19.88/月 | 100GB/月 | 11 月 7 日 |
 | <AirportInvite provider="yunjiexian" aria-label="云界线邀请注册">云界线<br>邀请注册</AirportInvite> | ¥19.88/月 | 130GB/月 | 11 月 4 日 |
 | [全球云](/posts/quanqiuyun)<br><AirportInvite provider="quanqiuyun" aria-label="全球云邀请注册">邀请注册</AirportInvite> | ¥20/月 | 120GB/月 | 8 月 2 日 |
-| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 | 150GB/月 | 12 月 2 日 |
+| [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 | 150GB/月 | 12 月 3 日 |
 | [Firefly](/posts/firefly)<br><AirportInvite provider="firefly" aria-label="Firefly邀请注册">邀请注册</AirportInvite> | ¥25/月 | 150GB/月 | 8 月 3 日 |
 
 ## 10 元以内的低价月付机场怎么选？
