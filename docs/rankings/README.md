@@ -1,8 +1,8 @@
 ---
 title: 全量机场排行与功能筛选
-description: 浏览机场测试收录的全部机场测评，按入门月付、Clash、Shadowrocket、节点地区、解锁样本与不限时流量包筛选，查看相关测评报告和数据日期。
+description: 按月付、客户端、节点地区或不限时流量包筛选机场，也可组合查看 OpenAI（ChatGPT）、Claude、Netflix（奈飞）和 YouTube 的支持标注及节点测试结果。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-06
 pageClass: ranking-directory
 ---
 

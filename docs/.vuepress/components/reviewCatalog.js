@@ -7,6 +7,16 @@ export const reviewSorts = [
   { value: 'price-desc', label: '月付从高到低' },
 ]
 
+const displayPriority = new Map([
+  ['/posts/wangjikuaiche', 1],
+  ['/posts/xxyun', 2],
+])
+
+export function compareReviewPriority(a, b) {
+  const unpinned = displayPriority.size + 1
+  return (displayPriority.get(a.path) ?? unpinned) - (displayPriority.get(b.path) ?? unpinned)
+}
+
 export const reviewCatalog = [
   {
     name: '小明Cloud', path: '/posts/xiaomingcloud',
@@ -126,7 +136,8 @@ export const reviewCatalog = [
   },
   {
     name: '网际快车', path: '/posts/wangjikuaiche',
-    price: 28, priceNote: '30 天 · 每日清零', focus: '60GB/天 · 日享与一次性流量包', date: '2026-11-04',
+    price: 28, priceNote: '30 天 · 每日清零', focus: '60GB/天 · 日享与一次性流量包', date: '2026-12-06',
+    platformNote: 'OpenAI、Claude 对话待验证。奈飞预告和 YouTube 视频已播放。',
   },
   {
     name: '唯兔云', path: '/posts/weituyun',
@@ -136,8 +147,9 @@ export const reviewCatalog = [
     name: '无忧链接', path: '/posts/wuyou',
     price: 19, focus: '100GB 月付 · 节点状态与技术支持', date: '2026-08-04',
   },
-].sort((a, b) => b.date.localeCompare(a.date))
+].sort((a, b) => compareReviewPriority(a, b) || b.date.localeCompare(a.date))
 
+export const pinnedReviews = reviewCatalog.filter(({ path }) => displayPriority.has(path))
 export const reviewByPath = new Map(reviewCatalog.map((review) => [review.path, review]))
 
 export function findReviews({ keyword = '', maxPrice = '', sort = 'recent', capabilities = [] }) {
@@ -149,7 +161,9 @@ export function findReviews({ keyword = '', maxPrice = '', sort = 'recent', capa
     const text = `${name} ${focus} ${priceNote ?? ''} ${capabilitySearchText(path)}`.normalize('NFKC').toLowerCase()
     return terms.every((term) => text.includes(term))
   })
-  if (sort === 'price-asc') results.sort((a, b) => a.price - b.price)
-  if (sort === 'price-desc') results.sort((a, b) => b.price - a.price)
+  if (sort === 'price-asc' || sort === 'price-desc') {
+    const direction = sort === 'price-asc' ? 1 : -1
+    results.sort((a, b) => compareReviewPriority(a, b) || direction * (a.price - b.price))
+  }
   return results
 }

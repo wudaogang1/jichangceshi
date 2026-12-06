@@ -50,7 +50,7 @@ function toggle(capability) {
       </div>
     </div>
     <div class="provider-capability-note">
-      多选时需同时满足。功能按机场汇总，解锁以测评中的节点样本为准。
+      多选时需同时满足。支持平台按机场收录，包含本站标注和节点测试记录。具体节点的对话或播放结果见单项测评。
     </div>
   </component>
 </template>

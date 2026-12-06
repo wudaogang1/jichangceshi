@@ -4,6 +4,7 @@ import { RouteLink } from 'vuepress/client'
 import ProviderCapabilityFilters from './ProviderCapabilityFilters.vue'
 import ProviderLogo from './ProviderLogo.vue'
 import { capabilitySearchText, matchesCapabilities } from './providerCapabilities.js'
+import { compareReviewPriority } from './reviewCatalog.js'
 
 const reviews = [
   ['U1s1', 'u1s1', '四款月付用小写 `u1s1` 验券、年付成本、五地节点与官方客户端', 'U1s1 机场深度测评'],
@@ -34,7 +35,7 @@ const reviews = [
   ['快狸', 'kuaili', '套餐、单位流量成本、节点与客户端', '快狸套餐与节点测评'],
   ['全球云', 'quanqiuyun', '套餐、节点、客户端与页面数据差异', '全球云套餐与节点测评'],
   ['速界', 'sujie', '套餐、节点、客户端与流量差异', '速界套餐与流量测评'],
-  ['网际快车', 'wangjikuaiche', '日享套餐、长期流量包、节点倍率', '网际快车流量包测评'],
+  ['网际快车', 'wangjikuaiche', '日享套餐、长期流量包、节点倍率与四个平台的节点实测', '网际快车套餐与平台测评'],
   ['唯兔云', 'weituyun', '套餐、节点状态、客户端与优惠信息', '唯兔云套餐与节点测评'],
   ['无忧链接', 'wuyou', '套餐、节点状态、客户端与技术支持', '无忧链接套餐与节点测评'],
   ['XXYUN', 'xxyun', '套餐、客户端限制、节点与后台差异', 'XXYUN 套餐与客户端测评'],
@@ -45,7 +46,7 @@ const reviews = [
   linkText,
   coverageParts: coverage.split('`'),
   searchText: normalizeSearch(`${name} ${slug} ${linkText} ${coverage} ${capabilitySearchText(`/posts/${slug}`)}`),
-}))
+})).sort(compareReviewPriority)
 
 const coverageOptions = [
   { value: 'price', label: '价格与付款', pattern: /价格|付款|流量成本/u },

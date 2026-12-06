@@ -1,8 +1,8 @@
 ---
 title: 2026 机场套餐价格榜｜33 家月付与不限时套餐对比
-description: 33 家机场套餐价格从低到高排列，记录标价 ¥3–¥25。比较低价月付机场、不限时流量包和年付成本，附流量、计费周期与报价日期。
+description: 对比 33 家机场的最低套餐标价，记录价格为 ¥3–¥25。比较低价月付机场、不限时流量包和年付成本，附流量、计费周期与报价日期。
 date: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-05
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -22,7 +22,7 @@ keywords:
 
 ## 33 家机场套餐价格表
 
-每家列一款记录中能独立购买的最低价套餐，按单次付款的商品原价从低到高排列。表中价格为优惠前金额。需搭配主套餐的流量加油包不计入起步价，年付月均价在下文单独计算。流量一栏沿用商品标称额度，采用多倍扣量的线路会更早用完额度。
+每家列一款记录中能独立购买的最低价套餐。网际快车和 XXYUN 依次置顶，其余机场按单次付款原价从低到高排列。表中价格为优惠前金额。需搭配主套餐的流量加油包不计入起步价，年付月均价在下文单独计算。流量一栏沿用商品标称额度，采用多倍扣量的线路会更早用完额度。
 
 表中为 **2026 年 8 月、11 月和 12 月的报价**，日期指各套餐的记录时间。限时档、新人体验档的购买资格需在结算时复核。表中的站内链接对应 29 篇单项测评。杏花云、极速123、神行加速和云界线为补充记录，可通过表内入口注册。
 
@@ -30,6 +30,8 @@ keywords:
 
 | 机场与入口 | 最低套餐价 | 标称流量 | 记录日期 |
 | --- | --- | --- | --- |
+| [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 / 次 | 20GB，不限时 | 11 月 4 日 |
+| [XXYUN](/posts/xxyun)<br><AirportInvite provider="xxyun" aria-label="XXYUN邀请注册">邀请注册</AirportInvite> | ¥9.99/月 | 100GB/月 | 11 月 8–9 日 |
 | <AirportInvite provider="xinghuayun" aria-label="杏花云邀请注册">杏花云<br>邀请注册</AirportInvite> | ¥3/月 | 200GB/月 | 11 月 18 日 |
 | [宝云](/posts/baoyun)<br><AirportInvite provider="baoyun" aria-label="宝云邀请注册">邀请注册</AirportInvite> | ¥4/月 | 200GB/月 | 11 月 16 日 |
 | [小明Cloud](/posts/xiaomingcloud)<br><AirportInvite provider="xiaomingcloud" aria-label="小明Cloud邀请注册">邀请注册</AirportInvite> | ¥5/月 | 200GB/月 | 11 月 19–20 日 |
@@ -38,11 +40,9 @@ keywords:
 | [锦云](/posts/jinyun)<br><AirportInvite provider="jinyun" aria-label="锦云邀请注册">邀请注册</AirportInvite> | ¥6/月 | 50GB/月 | 11 月 15 日 |
 | [九云](/posts/jiuyun)<br><AirportInvite provider="jiuyun" aria-label="九云邀请注册">邀请注册</AirportInvite> | ¥6/月 | 150GB/月 | 11 月 16 日 |
 | [熊猫Cloud](/posts/pandacloud)<br><AirportInvite provider="pandacloud" aria-label="熊猫Cloud邀请注册">邀请注册</AirportInvite> | ¥6/月 | 300GB/月 | 11 月 16 日 |
-| [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 / 次 | 20GB，不限时 | 11 月 4 日 |
 | [一号 One](/posts/yihao-one)<br><AirportInvite provider="yihao-one" aria-label="一号 One邀请注册">邀请注册</AirportInvite> | ¥7/月 | 100GB/月 | 11 月 15 日 |
 | [稳连云](/posts/wenlianyun)<br><AirportInvite provider="wenlianyun" aria-label="稳连云邀请注册">邀请注册</AirportInvite> | ¥8/月 | 100GB/月 | 11 月 15 日 |
 | [秒秒云](/posts/miaomiaoyun)<br><AirportInvite provider="miaomiaoyun" aria-label="秒秒云邀请注册">邀请注册</AirportInvite> | ¥9/月 | 128GB/月 | 11 月 14 日 |
-| [XXYUN](/posts/xxyun)<br><AirportInvite provider="xxyun" aria-label="XXYUN邀请注册">邀请注册</AirportInvite> | ¥9.99/月 | 100GB/月 | 11 月 8–9 日 |
 | [山水云](/posts/shanshuiyun)<br><AirportInvite provider="shanshuiyun" aria-label="山水云邀请注册">邀请注册</AirportInvite> | ¥12/月 | 100GB/月 | 11 月 12 日 |
 | [唯兔云](/posts/weituyun)<br><AirportInvite provider="weituyun" aria-label="唯兔云邀请注册">邀请注册</AirportInvite> | ¥14.90/月（限时） | 100GB/月 | 8 月 2 日 |
 | [环球梯](/posts/huanqiuti)<br><AirportInvite provider="huanqiuti" aria-label="环球梯邀请注册">邀请注册</AirportInvite> | ¥15/月 | 60GB/月 | 11 月 7 日 |

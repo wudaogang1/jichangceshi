@@ -26,23 +26,29 @@ export const capabilityGroups = [
     ],
   },
   {
-    label: '解锁样本',
+    label: '支持平台',
     options: [
-      ['openai', 'ChatGPT / OpenAI'],
-      ['netflix', 'Netflix'],
-      ['youtube', 'YouTube'],
+      ['openai', 'OpenAI（ChatGPT）'],
       ['claude', 'Claude'],
+      ['netflix', 'Netflix（奈飞）'],
+      ['youtube', 'YouTube'],
       ['disney', 'Disney+'],
     ],
   },
+]
+
+export const platformPresets = [
+  { label: 'OpenAI（ChatGPT）和 Claude', features: ['openai', 'claude'], summary: '查看同时收录这两项 AI 服务的机场' },
+  { label: 'Netflix（奈飞）和 YouTube', features: ['netflix', 'youtube'], summary: '比较两项视频服务的支持情况和播放记录' },
+  { label: '同时筛选四个平台', features: ['openai', 'claude', 'netflix', 'youtube'], summary: '按机场汇总，具体节点和测试结果见测评' },
 ]
 
 const labels = new Map(capabilityGroups.flatMap(({ options }) => options))
 const regions = ['hong-kong', 'taiwan', 'japan', 'singapore', 'united-states']
 const commonImports = ['clash', 'shadowrocket', 'sing-box', 'subscription']
 
-// Each entry is backed by the review with the same slug. Client docs and recorded
-// node lists qualify as entries, while unlocks require a positive sample.
+// Platform filters include editorial listings and recorded node tests.
+// Each review explains which actions were verified on the tested nodes.
 const providers = new Map(Object.entries({
   andy: ['clash', 'shadowrocket', 'subscription', 'no-expiry'],
   baoyun: [...commonImports, ...regions],
@@ -73,7 +79,7 @@ const providers = new Map(Object.entries({
   quanqiuyun: ['clash', 'shadowrocket', 'official-app', 'no-expiry', ...regions],
   sujie: [...regions],
   u1s1: ['official-app', 'no-expiry', ...regions],
-  wangjikuaiche: ['clash', 'shadowrocket', 'subscription', 'no-expiry', ...regions],
+  wangjikuaiche: ['clash', 'shadowrocket', 'subscription', 'no-expiry', 'openai', 'claude', 'netflix', 'youtube', ...regions],
   weituyun: ['no-expiry', ...regions],
   wuyou: ['no-expiry', ...regions],
 }).map(([slug, capabilities]) => [`/posts/${slug}`, new Set(capabilities)]))

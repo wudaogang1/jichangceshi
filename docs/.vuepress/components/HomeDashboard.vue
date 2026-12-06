@@ -2,12 +2,14 @@
 import { computed, ref } from 'vue'
 import { RouteLink } from 'vuepress/client'
 import ProviderCapabilityFilters from './ProviderCapabilityFilters.vue'
+import ProviderLogo from './ProviderLogo.vue'
 import ProviderSiteLink from './ProviderSiteLink.vue'
 import SiteFooter from './SiteFooter.vue'
-import { findReviews, reviewBudgets, reviewCatalog as reviews, reviewSorts } from './reviewCatalog.js'
+import { platformPresets } from './providerCapabilities.js'
+import { findReviews, pinnedReviews, reviewBudgets, reviewCatalog as reviews, reviewSorts } from './reviewCatalog.js'
 
-const recentReviewCount = 6
-const moreReviews = reviews.slice(recentReviewCount, 12)
+const previewCount = 6
+const moreReviews = reviews.slice(previewCount, 12)
 const providerPaths = reviews.map(({ path }) => path)
 const selectedCapabilities = ref([])
 const keyword = ref('')
@@ -21,7 +23,7 @@ const visibleReviews = computed(() => hasFilters.value
   ? findReviews({
       keyword: keyword.value, maxPrice: maxPrice.value, sort: sort.value, capabilities: selectedCapabilities.value,
     })
-  : reviews.slice(0, recentReviewCount))
+  : reviews.slice(0, previewCount))
 
 function resetFilters() {
   selectedCapabilities.value = []
@@ -31,10 +33,12 @@ function resetFilters() {
 }
 
 const choices = [
-  { name: '月付 ¥10 及以下', summary: '按记录原价从低到高排列', path: '/rankings/?budget=10&sort=price-asc' },
+  ...platformPresets.map(({ label, summary, features }) => ({
+    name: label, summary, path: `/rankings/?features=${features.join(',')}`,
+  })),
+  { name: '月付 ¥10 及以下', summary: '比较预算内的入门套餐', path: '/rankings/?budget=10&sort=price-asc' },
   { name: 'Clash 系列', summary: '已记录 Clash 系列客户端入口或样本', path: '/rankings/?features=clash' },
   { name: '不限时流量包', summary: '测评记录包含不限时套餐', path: '/rankings/?features=no-expiry' },
-  { name: 'ChatGPT / OpenAI', summary: '查看有解锁样本的服务', path: '/rankings/?features=openai' },
 ]
 
 const tools = [
@@ -59,7 +63,7 @@ const topics = [
 ]
 
 const questions = [
-  { title: '机场排行的顺序代表什么？', answer: '排行默认按测评更新时间排列，也可按入门月付排序。价格来自测评时的商品记录，新人档、限时档和 30 天套餐另有标注。', path: '/about#排行与筛选口径', linkText: '查看排序口径' },
+  { title: '机场排行的顺序代表什么？', answer: '网际快车、XXYUN 符合筛选条件时依次置顶。其余机场默认按测评更新时间排列，也可按入门月付排序。', path: '/about#排行与筛选口径', linkText: '查看排序口径' },
   { title: '怎么找支持指定客户端和节点地区的机场？', answer: '在排行中同时勾选客户端和地区，例如 Clash 系列与日本。列表会保留具有两类记录的服务，再按月付预算缩小范围。', path: '/rankings/', linkText: '打开功能筛选' },
   { title: '解锁和稳定性该怎么核对？', answer: '先看测评中的节点样本与记录日期，再用自己的设备和常用网络做短周期验证。重点记录晚高峰延迟、丢包和连接失败。', path: '/posts/airport-speed-test', linkText: '查看实测步骤' },
 ]
@@ -70,7 +74,13 @@ const questions = [
     <section class="dashboard-hero" aria-labelledby="main-title">
       <div class="dashboard-hero-copy">
         <h1 id="main-title">机场排行与<span>订阅测评</span></h1>
-        <p>按月付价格、客户端、节点地区与解锁样本筛选。进入单项报告核对数据日期、套餐条件和实测证据。</p>
+        <nav v-if="pinnedReviews.length" class="dashboard-pinned" aria-label="置顶测评">
+          <span>置顶测评</span>
+          <RouteLink v-for="review in pinnedReviews" :key="review.path" :to="review.path">
+            <ProviderLogo :path="review.path" />{{ review.name }}
+          </RouteLink>
+        </nav>
+        <p>按月付价格、客户端和节点地区筛选机场，也可查看各家对 OpenAI（ChatGPT）、Claude、Netflix（奈飞）和 YouTube 的支持情况。</p>
         <div class="dashboard-hero-actions">
           <RouteLink class="site-button site-button-primary" to="/rankings/">查看完整排行 <span aria-hidden="true">→</span></RouteLink>
           <RouteLink class="site-button" to="/reports/">阅读月度报告</RouteLink>
@@ -92,8 +102,8 @@ const questions = [
       <section class="dashboard-panel dashboard-reviews" aria-labelledby="dashboard-reviews-title">
         <div class="dashboard-panel-head">
           <div>
-            <h2 id="dashboard-reviews-title">近期机场测评</h2>
-            <p>月付为测评记录的入门原价。新人或限时价格会单独标注。</p>
+            <h2 id="dashboard-reviews-title">机场测评</h2>
+            <p>网际快车、XXYUN 符合筛选条件时依次置顶。月付为测评记录的入门原价。</p>
           </div>
           <RouteLink class="dashboard-text-link" to="/rankings/">完整排行 <span aria-hidden="true">→</span></RouteLink>
         </div>
@@ -120,7 +130,7 @@ const questions = [
           </div>
           <div class="dashboard-filter-meta">
             <p class="review-filter-status" role="status">
-              {{ hasFilters ? `符合条件 ${visibleReviews.length} 家` : `显示最近 ${recentReviewCount} 家，可筛选 ${reviews.length} 家` }}
+              {{ hasFilters ? `符合条件 ${visibleReviews.length} 家` : `显示前 ${visibleReviews.length} 家，可筛选 ${reviews.length} 家` }}
             </p>
             <button type="reset" class="review-filter-reset" :disabled="!keyword && !hasFilters">重置筛选</button>
           </div>

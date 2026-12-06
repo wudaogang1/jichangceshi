@@ -3,18 +3,20 @@ import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { RouteLink, useRoute } from 'vuepress/client'
 import ProviderCapabilityFilters from './ProviderCapabilityFilters.vue'
 import ProviderSiteLink from './ProviderSiteLink.vue'
-import { capabilityGroups, capabilityLabels } from './providerCapabilities.js'
+import { capabilityGroups, capabilityLabels, platformPresets } from './providerCapabilities.js'
 import { findReviews, reviewBudgets, reviewCatalog, reviewSorts } from './reviewCatalog.js'
 
 const route = useRoute()
 const knownCapabilities = new Set(capabilityGroups.flatMap(({ options }) => options.map(([id]) => id)))
 const providerPaths = reviewCatalog.map(({ path }) => path)
 const lowestPrice = Math.min(...reviewCatalog.map(({ price }) => price))
+const latestReviewDate = reviewCatalog.reduce((latest, { date }) => date > latest ? date : latest, '')
 const presets = [
+  ...platformPresets,
   { label: '低月付', budget: '10', sort: 'price-asc' },
   { label: 'Clash 系列', features: ['clash'] },
   { label: '不限时流量包', features: ['no-expiry'] },
-  { label: 'Netflix 解锁样本', features: ['netflix'] },
+  { label: '仅筛选 Netflix', features: ['netflix'] },
 ]
 
 const keyword = ref('')
@@ -99,7 +101,7 @@ async function shareFilters() {
     <header class="rankings-hero">
       <div>
         <h1>机场排行</h1>
-        <p>按月付预算、客户端、节点地区和解锁样本筛选本站测评。选中的功能可组合使用。</p>
+        <p>按预算、客户端、节点地区或支持的平台筛选机场。组合筛选只显示所选条件全部匹配的机场。</p>
         <div class="rankings-hero-links">
           <RouteLink to="/posts/airport-compare">完整套餐价格表 <span aria-hidden="true">→</span></RouteLink>
           <RouteLink to="/posts/airport-price-ranking">月付与不限时价格榜 <span aria-hidden="true">→</span></RouteLink>
@@ -109,7 +111,7 @@ async function shareFilters() {
       <dl>
         <div><dt>已收录</dt><dd>{{ reviewCatalog.length }} <span>家</span></dd></div>
         <div><dt>记录月付低至</dt><dd>¥{{ lowestPrice }}</dd></div>
-        <div><dt>最近测评更新</dt><dd class="rankings-latest"><time :datetime="reviewCatalog[0].date">{{ reviewCatalog[0].date }}</time></dd></div>
+        <div><dt>最近测评更新</dt><dd class="rankings-latest"><time :datetime="latestReviewDate">{{ latestReviewDate }}</time></dd></div>
       </dl>
     </header>
 
@@ -156,7 +158,7 @@ async function shareFilters() {
       <div class="rankings-results-heading">
         <div>
           <h2 id="rankings-results-title" ref="heading" tabindex="-1">机场列表</h2>
-          <p>月付是测评记录的入门原价或 30 天付款金额。序号随当前排序变化。</p>
+          <p>网际快车、XXYUN 符合筛选条件时依次置顶，其余机场按所选方式排序。月付是测评记录的入门原价或 30 天付款金额。</p>
         </div>
         <RouteLink to="/posts/#单项测评">全部文章 <span aria-hidden="true">→</span></RouteLink>
       </div>
@@ -180,7 +182,7 @@ async function shareFilters() {
             <td><strong class="rankings-price">¥{{ review.price }}</strong><small v-if="review.priceNote" class="rankings-price-note">{{ review.priceNote }}</small></td>
             <td class="rankings-capability-column">
               <div class="rankings-tags">
-                <span v-for="label in capabilityLabels(review.path, features).slice(0, 3)" :key="label">{{ label }}</span>
+                <span v-for="label in capabilityLabels(review.path, features).slice(0, features.length || 3)" :key="label">{{ label }}</span>
               </div>
             </td>
             <td class="rankings-date-column"><time :datetime="review.date">{{ review.date }}</time></td>

@@ -17,6 +17,7 @@ defineProps({
     <span>
       <span class="provider-site-name">{{ review.name }}</span>
       <small>{{ review.focus }}</small>
+      <small v-if="review.platformNote">{{ review.platformNote }}</small>
     </span>
   </AirportInvite>
 </template>

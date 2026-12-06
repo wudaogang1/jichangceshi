@@ -2,7 +2,7 @@
 title: 2026 机场推荐｜29 家机场套餐价格、流量与客户端对比
 description: 对比本站 29 家机场的套餐价格、流量、有效期和客户端。按低价月付、不限时备用、大流量和 Clash 订阅挑选，逐家标注核查日期、验券结果和使用限制。
 date: 2026-08-03
-updated: 2026-12-03
+updated: 2026-12-05
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -46,7 +46,7 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 
 <span id="机场套餐价格榜"></span>
 
-预算优先时，可直接查看[机场套餐价格榜](/posts/airport-price-ranking)，按 33 家机场的最低套餐标价从低到高比较。
+预算优先时，可直接查看[机场套餐价格榜](/posts/airport-price-ranking)，比较 33 家机场各自的最低套餐标价。
 
 标价为记录时的原价，标有「验券」的金额为下单前看到的折后报价。折扣推算和待确认项目在各自的测评中说明。表中 GB/月为商家标注的月额度，一次性流量包列整包额度。
 
@@ -54,10 +54,14 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 
 ### 11 月和 12 月有价格或套餐记录的 20 家
 
+网际快车和 XXYUN 在本表优先展示。筛选后，只显示符合条件的套餐。
+
 <CompareTableFilter label="11 月和 12 月套餐" :provider-column="0" :price-column="1">
 
 | 机场测评 | 代表套餐 | 适合与限制 | 记录 |
 | --- | --- | --- | --- |
+| [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 一次付 · 20GB 不限时 | 少量备用可先看 20GB 档。¥28/30 天的 60GB 日享额度每日清零，部分线路有扣量倍率。 | 11 月 4 日 |
+| [XXYUN](/posts/xxyun)<br><AirportInvite provider="xxyun" aria-label="XXYUN邀请注册">邀请注册</AirportInvite> | ¥9.99/月 · 100GB/月 | 接受官方客户端可先试，新客验券 ¥8.99。另有 ¥66.66 的 500GB 不限时包。 | 11 月 8–9 日 |
 | [宝云](/posts/baoyun)<br><AirportInvite provider="baoyun" aria-label="宝云邀请注册">邀请注册</AirportInvite> | ¥4/月 · 200GB/月 | 两台设备的低价月付，验券 ¥3.20。另有 365 天流量包，后台有效期显示有出入。 | 11 月 16 日 |
 | [小明Cloud](/posts/xiaomingcloud)<br><AirportInvite provider="xiaomingcloud" aria-label="小明Cloud邀请注册">邀请注册</AirportInvite> | ¥5/月 · 200GB/月 | 小额起步，可升到 ¥10/月的 500GB。商品卡与文档的设备限制和按量包有效期有出入。 | 11 月 19–20 日 |
 | [安迪 AnDy Cloud](/posts/andy)<br><AirportInvite provider="andy" aria-label="安迪 AnDy Cloud邀请注册">邀请注册</AirportInvite> | ¥5/月 · 100GB/月 | 可先试 Clash 或 Shadowrocket 导入，验券 ¥4。重新购买一次性包会覆盖旧额度。 | 11 月 18 日 |
@@ -68,7 +72,6 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 | [一号 One](/posts/yihao-one)<br><AirportInvite provider="yihao-one" aria-label="一号 One邀请注册">邀请注册</AirportInvite> | ¥7/月 · 100GB/月 | 固定月用可先看入门档，优惠适用性待验证。高档的设备数说明有出入。 | 11 月 15 日 |
 | [稳连云](/posts/wenlianyun)<br><AirportInvite provider="wenlianyun" aria-label="稳连云邀请注册">邀请注册</AirportInvite> | ¥8/月 · 100GB/月 | 常规轻量月用，公告折算 ¥6.40，订阅窗口未显示最终应付金额。 | 11 月 15 日 |
 | [秒秒云](/posts/miaomiaoyun)<br><AirportInvite provider="miaomiaoyun" aria-label="秒秒云邀请注册">邀请注册</AirportInvite> | ¥9/月 · 128GB/月 | 有 Clash 和 Shadowrocket 导入入口，标注 3 台同时在线，验券 ¥7.20。 | 11 月 14 日 |
-| [XXYUN](/posts/xxyun)<br><AirportInvite provider="xxyun" aria-label="XXYUN邀请注册">邀请注册</AirportInvite> | ¥9.99/月 · 100GB/月 | 接受官方客户端可先试，新客验券 ¥8.99。另有 ¥66.66 的 500GB 不限时包。 | 11 月 8–9 日 |
 | [山水云](/posts/shanshuiyun)<br><AirportInvite provider="shanshuiyun" aria-label="山水云邀请注册">邀请注册</AirportInvite> | ¥12/月 · 100GB/月 | 适合希望按 1 倍扣量的月用用户，验券 ¥9.60，晚高峰表现需在常用网络下确认。 | 11 月 12 日 |
 | [环球梯](/posts/huanqiuti)<br><AirportInvite provider="huanqiuti" aria-label="环球梯邀请注册">邀请注册</AirportInvite> | ¥15/月 · 60GB/月 | 轻量试用，微享档本次未通过验券，第三方客户端订阅格式可向客服确认。 | 11 月 7 日 |
 | [极速Cloud](/posts/jisucloud)<br><AirportInvite provider="jisucloud" aria-label="极速Cloud邀请注册">邀请注册</AirportInvite> | ¥15 新人体验月 · 200GB | 体验档验券 ¥13.50。持续大用量可比常规 ¥30/月、1000GB，注意设备数和重置规则。 | 11 月 18 日 |
@@ -77,7 +80,6 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 | [榴莲云](/posts/liulianyun)<br><AirportInvite provider="liulianyun" aria-label="榴莲云邀请注册">邀请注册</AirportInvite> | ¥15/月 · 50GB/月 | 用量更大可看 140GB/月档，验券 ¥16.80。不同测试记录的节点样本有差异。 | 11 月 7 日 |
 | [光年梯](/posts/guangnianti)<br><AirportInvite provider="guangnianti" aria-label="光年梯邀请注册">邀请注册</AirportInvite> | ¥18/月 · 110GB/月 | 接受官方客户端可试入门档，首单验券 ¥13.50。常规套餐暂未提供通用订阅。 | 11 月 12 日 |
 | [U1s1](/posts/u1s1)<br><AirportInvite provider="u1s1" aria-label="U1s1邀请注册">邀请注册</AirportInvite> | ¥24.50/月 · 150GB/月 | 四款常规月付用小写 `u1s1` 验券均减 20%，150GB 月付预览 ¥19.60。288GB 不限时包 ¥168，此码不适用。 | 12 月 3 日 |
-| [网际快车](/posts/wangjikuaiche)<br><AirportInvite provider="wangjikuaiche" aria-label="网际快车邀请注册">邀请注册</AirportInvite> | ¥6.80 一次付 · 20GB 不限时 | 少量备用可先看 20GB 档。¥28/30 天的 60GB 日享额度每日清零，部分线路有扣量倍率。 | 11 月 4 日 |
 
 </CompareTableFilter>
 

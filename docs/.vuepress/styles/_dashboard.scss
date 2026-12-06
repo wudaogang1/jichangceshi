@@ -94,6 +94,31 @@
   white-space: nowrap;
 }
 
+.dashboard-pinned {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.9rem;
+  color: #c3dbda;
+  font-size: 0.86rem;
+}
+
+.dashboard-pinned a {
+  --provider-logo-size: 1.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2rem;
+  color: #f4fffd;
+  font-weight: 700;
+}
+
+.dashboard-pinned a:is(:hover, :focus-visible) {
+  color: #a7efd6;
+  text-decoration: underline;
+}
+
 .dashboard-home .home-dashboard .dashboard-hero-copy > p {
   max-width: 34rem;
   margin-top: 0.9rem;
