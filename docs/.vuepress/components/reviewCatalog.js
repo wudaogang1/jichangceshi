@@ -19,6 +19,10 @@ export function compareReviewPriority(a, b) {
 
 export const reviewCatalog = [
   {
+    name: 'FlyBit', path: '/posts/flybit',
+    price: 15, focus: '128 GiB 月付 · 36 元不限时流量包', date: '2026-12-09',
+  },
+  {
     name: '小明Cloud', path: '/posts/xiaomingcloud',
     price: 5, focus: '200GB 月付 · 365 天流量包', date: '2026-11-20',
   },

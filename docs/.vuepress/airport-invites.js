@@ -23,6 +23,10 @@ export const airportInvites = {
     name: 'Firefly',
     url: 'https://wudaogang0.fireflyaff.com/#/?code=PZlWmWbX',
   },
+  flybit: {
+    name: 'FlyBit',
+    url: 'https://goflybit.com/register?code=gsg1tyG4',
+  },
   guangnianti: {
     name: '光年梯',
     url: 'https://wudao.gntvipaff.cc/#/?code=btzIT9Fo',

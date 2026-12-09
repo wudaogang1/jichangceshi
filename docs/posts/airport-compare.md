@@ -1,8 +1,8 @@
 ---
-title: 2026 机场推荐｜29 家机场套餐价格、流量与客户端对比
-description: 对比本站 29 家机场的套餐价格、流量、有效期和客户端。按低价月付、不限时备用、大流量和 Clash 订阅挑选，逐家标注核查日期、验券结果和使用限制。
+title: 2026 机场推荐｜30 家机场套餐价格、流量与客户端对比
+description: 对比本站 30 家机场的套餐价格、流量、有效期和客户端。按低价月付、不限时备用、大流量和 Clash 订阅挑选，逐家标注核查日期、验券结果和使用限制。
 date: 2026-08-03
-updated: 2026-12-05
+updated: 2026-12-09
 author: jichangceshi
 lang: zh-CN
 keywords:
@@ -14,7 +14,7 @@ keywords:
   - 机场测评
 faqs:
   - question: 本站已有完整测评的机场里，哪家月付标价最低？
-    answer: 29 家已有单项测评的机场中，2026 年 11 月 16 日记录的宝云 200GB 月付标价最低，为 ¥4，商品卡标注最多两台设备。优惠和当前库存以结算页为准。
+    answer: 30 家已有单项测评的机场中，2026 年 11 月 16 日记录的宝云 200GB 月付标价最低，为 ¥4，商品卡标注最多两台设备。优惠和当前库存以结算页为准。
   - question: 不限时流量包和 365 天流量包怎么选？
     answer: 不限时包一般可在额度用完前持续使用，365 天总量包的额度在有效期内共用。购买前应核对商品卡和订单页是否一致，并确认续购时剩余流量能否保留。
   - question: 想用 Clash 或 Shadowrocket，有哪些机场可以先看？
@@ -25,11 +25,11 @@ faqs:
 import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 </script>
 
-# 2026 机场推荐｜29 家机场套餐价格、流量与客户端对比
+# 2026 机场推荐｜30 家机场套餐价格、流量与客户端对比
 
 **预算低可以先看宝云和小明Cloud，偶尔用可以比较网际快车和九云，常用 Clash 或 Shadowrocket 可以看秒秒云和安迪 AnDy Cloud。** 这些候选分别按初次支付金额、流量有效期和已核对的导入入口选出。
 
-主表汇总本站的 **29 家单项测评**，补充表列出 **4 家机场的套餐记录**，其中 3 家可查看单项测评。每家都列出适合的用法、购买前要核对的条件和数据日期。套餐记录来自 2026 年 8 月、11 月和 12 月。
+主表汇总本站的 **30 家单项测评**，补充表列出 **4 家机场的套餐记录**，其中 3 家可查看单项测评。每家都列出适合的用法、购买前要核对的条件和数据日期。套餐记录来自 2026 年 8 月、11 月和 12 月。
 
 [按需求选](#按使用需求挑机场) · [看全部套餐对比](#机场套餐对比与选购建议) · [查看购买前检查项](#购买前怎么核对)
 
@@ -52,7 +52,7 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 
 <AffiliateDisclosure />
 
-### 11 月和 12 月有价格或套餐记录的 20 家
+### 11 月和 12 月有价格或套餐记录的 21 家
 
 网际快车和 XXYUN 在本表优先展示。筛选后，只显示符合条件的套餐。
 
@@ -73,6 +73,7 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 | [稳连云](/posts/wenlianyun)<br><AirportInvite provider="wenlianyun" aria-label="稳连云邀请注册">邀请注册</AirportInvite> | ¥8/月 · 100GB/月 | 常规轻量月用，公告折算 ¥6.40，订阅窗口未显示最终应付金额。 | 11 月 15 日 |
 | [秒秒云](/posts/miaomiaoyun)<br><AirportInvite provider="miaomiaoyun" aria-label="秒秒云邀请注册">邀请注册</AirportInvite> | ¥9/月 · 128GB/月 | 有 Clash 和 Shadowrocket 导入入口，标注 3 台同时在线，验券 ¥7.20。 | 11 月 14 日 |
 | [山水云](/posts/shanshuiyun)<br><AirportInvite provider="shanshuiyun" aria-label="山水云邀请注册">邀请注册</AirportInvite> | ¥12/月 · 100GB/月 | 适合希望按 1 倍扣量的月用用户，验券 ¥9.60，晚高峰表现需在常用网络下确认。 | 11 月 12 日 |
+| [FlyBit](/posts/flybit)<br><AirportInvite provider="flybit">FlyBit 官方网址</AirportInvite> | ¥15/月 · 128 GiB/月 | 不限时 128 GiB 包 ¥36。128 GiB 月付已验证九折码 `flybit`，更换套餐会覆盖原套餐。 | 12 月 9 日 |
 | [环球梯](/posts/huanqiuti)<br><AirportInvite provider="huanqiuti" aria-label="环球梯邀请注册">邀请注册</AirportInvite> | ¥15/月 · 60GB/月 | 轻量试用，微享档本次未通过验券，第三方客户端订阅格式可向客服确认。 | 11 月 7 日 |
 | [极速Cloud](/posts/jisucloud)<br><AirportInvite provider="jisucloud" aria-label="极速Cloud邀请注册">邀请注册</AirportInvite> | ¥15 新人体验月 · 200GB | 体验档验券 ¥13.50。持续大用量可比常规 ¥30/月、1000GB，注意设备数和重置规则。 | 11 月 18 日 |
 | [大佬云](/posts/dalaoyun)<br><AirportInvite provider="dalaoyun" aria-label="大佬云邀请注册">邀请注册</AirportInvite> | ¥15/月 · 50GB/月（限时） | 另有 100GB/月的财云福利版，验券 ¥13.99。下载数据来自特定网络的样本。 | 11 月 7 日 |
@@ -129,7 +130,7 @@ import CompareTableFilter from '../.vuepress/components/CompareTableFilter.vue'
 
 ### 本站已有完整测评的机场里，哪家月付标价最低？
 
-29 家已有单项测评的机场中，2026 年 11 月 16 日记录的宝云 200GB 月付标价最低，为 ¥4，商品卡标注最多两台设备。优惠和当前库存以结算页为准。
+30 家已有单项测评的机场中，2026 年 11 月 16 日记录的宝云 200GB 月付标价最低，为 ¥4，商品卡标注最多两台设备。优惠和当前库存以结算页为准。
 
 ### 不限时流量包和 365 天流量包怎么选？
 

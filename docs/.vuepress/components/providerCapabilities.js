@@ -72,6 +72,7 @@ const providers = new Map(Object.entries({
   shandianshu: ['clash', 'no-expiry', ...regions],
   yunjiexian: ['clash', 'no-expiry', ...regions],
   firefly: ['no-expiry', ...regions],
+  flybit: [...commonImports, 'no-expiry', ...regions],
   cocoduck: ['clash', 'shadowrocket', 'official-app', 'subscription'],
   bianyunnode: [...regions],
   guangsuyun: ['clash', 'shadowrocket', 'official-app', 'no-expiry', ...regions],

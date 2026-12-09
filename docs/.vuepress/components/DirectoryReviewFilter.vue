@@ -7,6 +7,7 @@ import { capabilitySearchText, matchesCapabilities } from './providerCapabilitie
 import { compareReviewPriority } from './reviewCatalog.js'
 
 const reviews = [
+  ['FlyBit', 'flybit', '8 款套餐价格、`flybit` 九折验券、客户端与选购视频', 'FlyBit 机场测评'],
   ['U1s1', 'u1s1', '四款月付用小写 `u1s1` 验券、年付成本、五地节点与官方客户端', 'U1s1 机场深度测评'],
   ['小明Cloud', 'xiaomingcloud', '6 款套餐、设备限制、流量有效期与节点状态', '小明Cloud测评'],
   ['安迪 AnDy Cloud', 'andy', '6 款套餐、`ergs25` 六项验券、流量重置与客户端导入', '安迪机场测评'],
