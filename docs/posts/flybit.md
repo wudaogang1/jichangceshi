@@ -20,10 +20,10 @@ FlyBit 把 **128 GiB** 做成了两种套餐。一个月内用完，月付 **15 
 
 <figure class="wjkc-evidence">
   <video controls playsinline width="1280" height="720" preload="metadata" poster="/assets/flybit/plan-guide-poster.jpg" aria-label="FlyBit 套餐选择视频，含中文字幕" style="display:block;width:100%;height:auto">
-    <source src="/assets/flybit/plan-guide.mp4" type="video/mp4">
+    <source src="/assets/flybit/plan-guide.mp4?v=3" type="video/mp4">
     当前浏览器未显示播放器，可通过下方链接打开视频。
   </video>
-  <figcaption>49 秒普通话讲解，配中文字幕。看一至三个月的费用变化，以及后台显示「已验证」的九折码。<a href="/assets/flybit/plan-guide.mp4">单独打开视频</a></figcaption>
+  <figcaption>52 秒普通话男声讲解，配中文字幕。看一至三个月的费用变化，以及后台显示「已验证」的九折码。<a href="/assets/flybit/plan-guide.mp4?v=3">单独打开视频</a></figcaption>
 </figure>
 
 ## 月付套餐的流量、价格和设备数
