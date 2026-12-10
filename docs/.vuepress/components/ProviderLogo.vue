@@ -17,6 +17,7 @@ const logos = {
   '/posts/cocoduck': '/images/provider-logos/cocoduck.webp',
   '/posts/dalaoyun': '/images/provider-logos/dalaoyun.webp',
   '/posts/firefly': '/images/provider-logos/firefly.webp',
+  '/posts/flybit': '/images/provider-logos/flybit.png',
   '/posts/guangnianti': '/images/provider-logos/guangnianti.png',
   '/posts/guangsuyun': '/images/provider-logos/guangsuyun.png',
   '/posts/huanqiuti': '/images/provider-logos/huanqiuti.webp',
