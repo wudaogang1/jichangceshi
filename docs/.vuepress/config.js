@@ -137,7 +137,21 @@ const analyticsHead = ga4MeasurementId
         `window.dataLayer = window.dataLayer || [];
 function gtag() { window.dataLayer.push(arguments); }
 gtag('js', new Date());
-gtag('config', ${JSON.stringify(ga4MeasurementId)});`,
+gtag('config', ${JSON.stringify(ga4MeasurementId)});
+// One capture listener per event type, including before Vue hydration and after route changes.
+(function () {
+  function trackAffiliateClick(event) {
+    if (event.button !== (event.type === 'auxclick' ? 1 : 0) || !(event.target instanceof Element)) return;
+    const link = event.target.closest('a[rel~="sponsored"][href]');
+    if (!link || !['http:', 'https:'].includes(link.protocol) || link.origin === location.origin) return;
+    gtag('event', 'affiliate_click', {
+      page_path: location.pathname,
+      link_domain: link.hostname,
+    });
+  }
+  document.addEventListener('click', trackAffiliateClick, true);
+  document.addEventListener('auxclick', trackAffiliateClick, true);
+})();`,
       ],
     ]
   : []

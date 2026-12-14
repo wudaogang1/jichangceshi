@@ -100,6 +100,12 @@ for (const filePath of htmlFiles) {
   const route = routeFromFile(filePath)
   const html = readFileSync(filePath, 'utf8')
   const is404 = route === '/404.html'
+  if (html.includes('googletagmanager.com/gtag/js?id=')) {
+    assert(
+      html.split("gtag('event', 'affiliate_click',").length === 2,
+      `${route}: expected exactly one affiliate_click tracking script.`,
+    )
+  }
   const canonicals = [...html.matchAll(/<link rel="canonical" href="([^"]+)">/gu)]
   const robots = [...html.matchAll(/<meta name="robots" content="([^"]+)">/gu)]
 
