@@ -1,0 +1,117 @@
+# 2026-12-15 · NetworkToolbox.vue · 只读练习，代码节选，不能单独运行
+# 页面初始化、请求和测量逻辑，以及对应的按钮
+const probeCount = 5
+const activeRequests = new Set()
+let disposed = false
+const online = ref(null)
+const ipResult = ref({ state: 'idle' })
+const responseResult = ref({ state: 'idle' })
+const completedProbes = ref(0)
+
+function updateConnectionStatus() {
+  online.value = navigator.onLine
+}
+
+onMounted(() => {
+  updateConnectionStatus()
+  window.addEventListener('online', updateConnectionStatus)
+  window.addEventListener('offline', updateConnectionStatus)
+})
+
+onUnmounted(() => {
+  disposed = true
+  window.removeEventListener('online', updateConnectionStatus)
+  window.removeEventListener('offline', updateConnectionStatus)
+  for (const controller of activeRequests) controller.abort()
+})
+
+async function requestResource(url, read, timeout) {
+  const controller = new AbortController()
+  activeRequests.add(controller)
+  const deadline = window.setTimeout(() => controller.abort(), timeout)
+
+  try {
+    const response = await fetch(url, {
+      signal: controller.signal,
+      cache: 'no-store',
+      credentials: 'omit',
+      redirect: 'error',
+      referrerPolicy: 'no-referrer',
+    })
+    if (!response.ok) throw new Error('Unexpected HTTP status')
+    return await read(response)
+  } finally {
+    window.clearTimeout(deadline)
+    activeRequests.delete(controller)
+  }
+}
+async function measureResponse() {
+  if (responseResult.value.state === 'pending') return
+  responseResult.value = { state: 'pending' }
+  completedProbes.value = 0
+
+  const url = new URL(withBase('/images/logo.svg'), window.location.origin)
+  const run = Date.now()
+  const samples = []
+
+  for (let attempt = 0; attempt < probeCount && !disposed; attempt += 1) {
+    url.searchParams.set('network-probe', run + '-' + attempt)
+    const started = performance.now()
+
+    try {
+      const body = await requestResource(url, (response) => response.text(), 2500)
+      const elapsed = performance.now() - started
+      if (body.trimStart().startsWith('<svg')) samples.push(elapsed)
+    } catch {
+      // Keep the rest of the samples when one request fails or times out.
+    }
+    completedProbes.value = attempt + 1
+  }
+
+  if (disposed) return
+  if (!samples.length) {
+    responseResult.value = { state: 'error' }
+    return
+  }
+
+  samples.sort((first, second) => first - second)
+  const length = samples.length
+  const median = (samples[Math.floor((length - 1) / 2)] + samples[Math.floor(length / 2)]) / 2
+  responseResult.value = {
+    state: 'done',
+    median: median.toFixed(1),
+    minimum: samples[0].toFixed(1),
+    maximum: samples[length - 1].toFixed(1),
+    successes: length,
+  }
+}
+      <section class="toolbox-panel" aria-labelledby="toolbox-response">
+        <h2 id="toolbox-response">本站响应时间</h2>
+        <p>从浏览器发出请求到读完本站小型静态资源，连续测量 {{ probeCount }} 次。</p>
+        <div class="toolbox-result" role="status">
+          <dl v-if="responseResult.state === 'done'" class="toolbox-metrics">
+            <div>
+              <dt>中位耗时</dt>
+              <dd>{{ responseResult.median }} <span>ms</span></dd>
+            </div>
+            <div>
+              <dt>最快至最慢</dt>
+              <dd>{{ responseResult.minimum }}–{{ responseResult.maximum }} <span>ms</span></dd>
+            </div>
+            <div>
+              <dt>成功请求</dt>
+              <dd>{{ responseResult.successes }}/{{ probeCount }}</dd>
+            </div>
+          </dl>
+          <p v-else-if="responseResult.state === 'pending'">正在测量 {{ completedProbes }}/{{ probeCount }}…</p>
+          <p v-else-if="responseResult.state === 'error'">{{ probeCount }} 次请求均失败。请检查连接后重试。</p>
+          <p v-else>等待测量</p>
+        </div>
+        <p class="toolbox-note">结果描述浏览器访问本站的 HTTP 耗时。测量节点延迟、丢包或带宽可参考 <RouteLink to="/posts/airport-speed-test">机场测速方法</RouteLink>。</p>
+        <button
+          class="site-button site-button-primary"
+          type="button"
+          :disabled="responseResult.state === 'pending'"
+          @click="measureResponse"
+        >{{ responseResult.state === 'done' ? '重新测量' : '测量本站响应' }}</button>
+      </section>

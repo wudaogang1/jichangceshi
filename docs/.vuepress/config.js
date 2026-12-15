@@ -265,6 +265,7 @@ export default defineUserConfig({
             { text: 'Clash Mi', link: '/posts/clash-mi' },
             { text: 'V2RayN', link: '/posts/v2rayn' },
             { text: 'Shadowrocket', link: '/posts/shadowrocket' },
+            { text: 'Codex Mac 桌面版', link: '/posts/codex-mac' },
           ],
         },
         {

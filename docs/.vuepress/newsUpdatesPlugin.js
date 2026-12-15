@@ -8,6 +8,7 @@ const articleCategories = {
   '/posts/clash-mi': '客户端教程',
   '/posts/v2rayn': '客户端教程',
   '/posts/shadowrocket': '客户端教程',
+  '/posts/codex-mac': '客户端教程',
 }
 
 function articleDate(value) {
