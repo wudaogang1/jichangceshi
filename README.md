@@ -25,7 +25,7 @@ https://jichangceshi.com/tools/dns-leak-test/
 
 ## 📸 晚间测速截图
 
-[![网际快车香港节点测速，下载 182.31 Mbps，上传 41.43 Mbps，延迟 200 ms](docs/.vuepress/public/images/wjkc-speedtest-user-2026-11-04.png)](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+[![网际快车香港节点测速，下载 182.31 Mbps，上传 41.43 Mbps，延迟 200 ms](https://jichangceshi.com/images/wjkc-speedtest-user-2026-11-04.png)](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
 
 这张截图由用户提供，测试时间为北京时间 21:01。香港节点连接到桃园测速服务器，下载达到 **182.31 Mbps**，延迟仍有 **200 ms**。下载大文件和实时通话要看不同的指标。[查看测试条件](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [看懂测速结果](https://jichangceshi.com/posts/airport-speed-test?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
 
