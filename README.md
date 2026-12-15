@@ -1,32 +1,55 @@
-# 机场测试 · 节点实测与网络检测
+# 机场测试 · 免费网络检测与机场实测
 
-[**查机场排行**](https://jichangceshi.com/rankings/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [**看月度报告**](https://jichangceshi.com/reports/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [**查风险记录**](https://jichangceshi.com/risks/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [**打开网络工具箱**](https://jichangceshi.com/tools/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+## ⚠️ 测试前请先看
 
-**能打开 Claude 登录页，就能正常对话吗？** 在 [机场测试](https://jichangceshi.com/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)，你可以按平台筛选机场，再回到测评里核对测试日期、节点和实际完成的操作。
+- 下方工具检测当前浏览器的网络，**不用提交订阅地址、账号或密码**。
+- 共享节点的速度会随时段变化。直播、视频上传或跨境办公前，建议在常用时段用自己的设备复测。
 
-## 一次实测能说明什么？
+**Telegram 联系**　[@sellvpn000](https://t.me/sellvpn000) · [提交测评线索](https://jichangceshi.com/submit/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [查看最新报告](https://jichangceshi.com/reports/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
 
-以 [网际快车 2026 年 12 月 6 日实测](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme#platform-support) 为例，当次订阅里有 34 条节点，测试时连通了 11 条。下面的记录只适用于当时测到的节点。
+## 🧰 免费检测工具
 
-| 想用的服务 | 当次实际测到哪一步 |
-| --- | --- |
-| [ChatGPT 和 Claude](https://jichangceshi.com/rankings/?features=openai,claude&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) | 美国和台湾的测试节点能打开 ChatGPT 对话页和 Claude 登录页。登录后能否收到回复，仍待验证。 |
-| [Netflix 和 YouTube](https://jichangceshi.com/rankings/?features=netflix,youtube&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) | 新加坡节点播放了 YouTube 视频，美国节点播放了 Netflix 公开预告。付费正片能否播放，仍待验证。 |
+**[检测 ChatGPT、Claude 和流媒体网页响应](https://jichangceshi.com/tools/streaming-check/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)**
 
-对比其他服务商时，先看 [四个平台的筛选结果](https://jichangceshi.com/rankings/?features=openai,claude,netflix,youtube&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)，再用 [测评方法与证据分级](https://jichangceshi.com/about?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 区分商家说明和实测结果。
+```text
+https://jichangceshi.com/tools/streaming-check/
+```
 
-## 用自己的网络复测
+**[检查 DNS 解析服务商](https://jichangceshi.com/tools/dns-leak-test/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)**
 
-1. **记录出口。** 用 [IP 查询](https://jichangceshi.com/tools/ip-check/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 记下当前地区和运营商。切换节点后再查一次，看看出口是否变化。
-2. **测试平台。** 打开 [流媒体与 AI 检测](https://jichangceshi.com/tools/streaming-check/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 查看网页响应。想验证播放或对话，还要在对应平台实际试一次。
-3. **排查差异。** 如果同一设备上的结果前后不一致，用 [DNS 泄漏检测](https://jichangceshi.com/tools/dns-leak-test/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 对照解析服务商。记录时间、网络和节点，复测时每次只换一个条件。
+```text
+https://jichangceshi.com/tools/dns-leak-test/
+```
 
-## 付款前再查两项
+切换节点前后各查一次 [出口 IP 和地区](https://jichangceshi.com/tools/ip-check/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)，再对照 [网络工具箱](https://jichangceshi.com/tools/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 的结果。
 
-- **预算**　[月付 10 元以内的套餐](https://jichangceshi.com/rankings/?budget=10&sort=price-asc&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [优惠记录](https://jichangceshi.com/deals/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)。核对折扣适用周期和续费价。
-- **近期变化**　[风险记录](https://jichangceshi.com/risks/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [更新归档](https://jichangceshi.com/reports/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)。先看记录日期，再判断是否仍适用。
+## 📸 晚间测速截图
 
-站内部分链接可能带来推广佣金。价格以结算页为准。[提交测评线索](https://jichangceshi.com/submit/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) 时请隐去账号、订阅地址和个人信息。
+[![网际快车香港节点测速，下载 182.31 Mbps，上传 41.43 Mbps，延迟 200 ms](docs/.vuepress/public/images/wjkc-speedtest-user-2026-11-04.png)](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+
+这张截图由用户提供，测试时间为北京时间 21:01。香港节点连接到桃园测速服务器，下载达到 **182.31 Mbps**，延迟仍有 **200 ms**。下载大文件和实时通话要看不同的指标。[查看测试条件](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [看懂测速结果](https://jichangceshi.com/posts/airport-speed-test?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+
+## 📱 按用途找实测
+
+- 🤖 [ChatGPT 和 Claude](https://jichangceshi.com/rankings/?features=openai,claude&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)　区分打开网页、登录和收到回复。
+- 🎬 [Netflix 和 YouTube](https://jichangceshi.com/rankings/?features=netflix,youtube&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)　核对播放的是公开预告还是完整影片。
+- 💻 [下载客户端](https://jichangceshi.com/tools/download/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)　按设备选择安装包，导入订阅后再复测。
+
+## 常见问题（FAQ）
+
+### 记录里有 34 条节点，为什么只有 11 条连通？
+
+[网际快车 2026 年 12 月 6 日的记录](https://jichangceshi.com/posts/wangjikuaiche?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme#platform-support) 中，34 条是订阅列出的数量，11 条是当次测试连通的数量。两者都不能代表你现在的可用数量。[查看测评方法](https://jichangceshi.com/about?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+
+### 能打开 Claude 登录页，就能正常对话吗？
+
+还不能确定。当次测试使用未登录的浏览器，只验证了登录页能打开。要确认对话可用，还需要登录后实际发送问题并收到回复。
+
+## 💡 付费套餐怎么选？
+
+[月付 10 元以内](https://jichangceshi.com/rankings/?budget=10&sort=price-asc&utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [完整排行](https://jichangceshi.com/rankings/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [优惠记录](https://jichangceshi.com/deals/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme) · [风险记录](https://jichangceshi.com/risks/?utm_source=github&utm_medium=referral&utm_campaign=jichangceshi_readme)
+
+先看近期限制和退款条件，再核对续费价。站内部分链接可能带来推广佣金。报价以结算页为准。
 
 <details>
 <summary>维护指南 · 更新测评和检查页面</summary>
