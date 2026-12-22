@@ -23,6 +23,7 @@ import { RouteLink } from 'vuepress/client'
         <RouteLink to="/posts/airport-price-ranking">套餐价格榜</RouteLink>
         <RouteLink to="/posts/">内容目录</RouteLink>
         <RouteLink to="/topics/">概念指南</RouteLink>
+        <RouteLink to="/friends/">友情链接</RouteLink>
         <RouteLink to="/about">测评方法</RouteLink>
         <RouteLink to="/submit/">提交测评</RouteLink>
         <a href="https://t.me/sellvpn000" target="_blank" rel="noopener noreferrer">Telegram</a>
