@@ -105,7 +105,7 @@ export const airportInvites = {
   },
   weituyun: {
     name: '唯兔云',
-    url: 'https://sellvpn.v2cvipaff.cc/#/?code=hr6gESut',
+    url: 'https://wudao01.v2yunvipaff.com/#/?code=hr6gESut',
   },
   wenlianyun: {
     name: '稳连云',
