@@ -32,7 +32,7 @@ export const reviewCatalog = [
   },
   {
     name: '宝云', path: '/posts/baoyun',
-    price: 4, focus: '200GB 月付验券 ¥3.20 · 五地连接测试', date: '2026-12-23',
+    price: 4, focus: '200GB 月付验券 ¥3.20 · 五地下载测速', date: '2026-12-23',
   },
   {
     name: '九云', path: '/posts/jiuyun',
