@@ -53,9 +53,7 @@ keywords:
 
 换手机登录老账号，也可能看到 **SMS Fee**。Telegram 的[短信费用说明](https://core.telegram.org/constructor/auth.sentCodePaymentRequired)提到，部分国家或运营商的验证短信成本较高，官方应用可能要求购买 Telegram Premium，才能继续这一次登录或注册。单凭 +86 区号，无法判断你的账号一定会遇到这项要求。
 
-先读清页面显示的金额、币种、订阅期限和续费条款。若还没完成页面所要求的步骤，就不能凭这张收费提示判断短信已经发出。准备付款前，可以先看登录页是否提供自己已经设置好的通行密钥等其他选项。
-
-不要根据别人的截图认定自己应该付同样的价格。遇到私人收款码、代收验证码或索取两步验证密码的私信，先停下来，直接从官方应用或[Telegram 支持页面](https://telegram.org/support)核实。
+停在这一步时，验证码可能还没发出。想知道能不能用其他方式登录、一周 Premium 会不会续费，或已扣款却仍回到收费页，请看[Telegram 登录收费怎么解决？核对 SMS Fee 和付款记录](/posts/telegram-sms-fee)。
 
 ## 提示检查邮箱
 

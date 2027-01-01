@@ -1,4 +1,5 @@
 const articleCategories = {
+  '/posts/telegram-sms-fee': '工具指南',
   '/posts/telegram-login-code': '工具指南',
   '/posts/telegram-jisou': '工具指南',
   '/posts/airport-compare': '套餐对比',

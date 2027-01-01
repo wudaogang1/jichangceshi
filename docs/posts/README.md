@@ -61,6 +61,7 @@ import DirectoryReviewFilter from '../.vuepress/components/DirectoryReviewFilter
 
 ## 客户端与工具指南
 
+- [Telegram 登录收费怎么解决？+86 老账号的 SMS Fee 说明](/posts/telegram-sms-fee)
 - [Telegram +86 收不到验证码？换机登录与短信费排查](/posts/telegram-login-code)
 - [国内怎么用 Codex？Mac 桌面版入门与网际快车实测](/posts/codex-mac)
 - [Clash Mi：下载安装、导入订阅与节点切换](/posts/clash-mi)
